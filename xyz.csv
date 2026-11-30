@@ -1,5 +1,6 @@
 id,domain,status,purchase_price,renewal_price,attractiveness,demand,length,registrar,created_at,expires_at
 b86ac8ed-bbad-48cc-a01d-33c630b34469,tilly.xyz,resell,,,high,low,5,,,
+965e4ca8-0334-4e44-9897-380190bf5bd4,alto.xyz,resell,,,high,medium,4,"Chengdu West Dimension Digital Technology Co., Ltd.",07/11/2016 02:50,07/11/2029 23:59
 5c9d17c5-419c-48b9-85f3-2bc48295970c,ve.xyz,premium,1035.2,1035.2,high,low,3,spaceship,,
 58f8ef88-0c44-4e94-96fb-effea3432e44,napa.xyz,available,,,high,low,4,,,
 bb95f705-5b27-4da0-b882-83fd335f248f,deskfast.xyz,resell,,,high,low,8,,,
@@ -9,12 +10,14 @@ d09a94fe-009c-4d82-9968-a30be3d3e898,hibernise.xyz,available,1.79,17.29,high,low
 03442059-2a6d-4737-aaa9-54ee3120c25d,ecocar.xyz,resell,,,high,low,6,,,
 b8a29c10-1882-4e69-a3b2-9bf02072f5a1,moisturise.xyz,resell,,,high,low,10,,,
 fb5a9208-7ef3-49f0-ab1a-b8c2260061c2,westernized.xyz,available,12.3,11.2,high,high,11,cloudflare,,
+6610b869-89d8-4572-a60a-2dd9cef9cdca,composting.xyz,resell,,,high,low,10,Squarespace Domains II LLC,15/08/2022 08:10,15/08/2030 23:59
 5ede9726-f31b-45e7-b45c-89df2d5a25a7,nonspecialist.xyz,available,,,high,high,13,,,
 15717c34-5c82-4c2f-8a2e-042df5ff106a,wigmaking.xyz,available,,,high,low,9,,,
 0cd0745f-f6b5-465c-8a85-95bb06b41a4c,pseudogene.xyz,available,5,,high,low,10,unstoppable,,
 01559a85-3b45-47ce-b989-fabb68b93ac8,anecdotist.xyz,available,2.79,17.29,high,low,10,namesilo,,
 27dced87-ddfc-4c84-8848-1f06df2cca8f,rush.xyz,resell,,,high,low,4,Dynadot Inc,21/08/2020 08:21,21/08/2030 23:59
 15a7a0b3-a3d7-48c5-bbef-79fd92fb4101,mimosas.xyz,resell,,,high,medium,7,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),25/09/2026 05:16,25/09/2027 23:59
+8f5f4966-728c-427f-b245-737206fc54cf,and.xyz,resell,,,high,medium,3,"Spaceship, Inc.",31/10/2023 02:18,31/10/2027 23:59
 038dd5e6-8c1a-4a37-93db-40b8e7ea8b04,untethered.xyz,resell,,,high,low,10,"Wild West Domains, LLC",19/01/2019 23:35,19/01/2027 23:59
 988dc350-3d45-4a40-a368-a361d472eb70,uci.xyz,resell,,,high,low,3,,,
 f055c2c4-5f44-4a98-9060-36f446257ab4,piggybacked.xyz,available,,,high,low,11,,,
@@ -27,12 +30,15 @@ ee1f65c1-d239-4115-8e7c-3be20bbb8739,babyproofer.xyz,available,2.79,17.29,high,l
 8ac16064-b7b3-4205-86d6-4247c1db46f6,bab.xyz,resell,,,high,low,3,,,
 fbece36b-6117-4f12-8c04-55b2ba646ad0,snore.xyz,resell,17250,20.99,high,low,5,Squarespace Domains II LLC,03/06/2020 02:02,03/06/2030 23:59
 dff15535-b919-4304-9237-9b1ead60b0d0,blindingly.xyz,available,1.79,17.29,high,high,10,namesilo,,
+cc875272-ab58-4bff-be44-00f3472c420f,jolt.xyz,resell,,,high,medium,4,"Spaceship, Inc.",13/06/2014 02:27,13/06/2030 23:59
 8c550e7a-f65a-435a-bf2b-36167f3da1ee,palmyra.xyz,resell,,,high,low,7,,,
 6a2126d9-2fd7-4e5f-9775-58c1128505dd,videophile.xyz,available,2,21.48,high,low,10,namecheap,,
+2c6221a5-5413-44b9-974c-8aa0d27dc1b0,deviation.xyz,resell,,,high,low,9,Dynadot Inc,11/02/2020 10:02,11/02/2028 23:59
 b25375b4-b7e2-4819-8a6b-3a0e5f45df30,cosher.xyz,available,2.06,13.97,high,low,6,spaceship,,
 c7efea8d-6ad6-468a-8801-59a5c0d836ab,impossibility.xyz,resell,,,high,low,13,,,
 b737d14a-a4ab-4da4-a021-fca288a1ccae,ravenous.xyz,resell,,,high,low,8,,,
 599d6383-dcb1-4ceb-bc34-354db82ccc60,ballhandler.xyz,available,1.5,14.45,high,low,11,dynadot,,
+a852d947-5397-4cdd-a0ee-2676e13446c7,camouflage.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",02/06/2014 16:54,02/06/2027 23:59
 a03c290a-ef95-4c8b-a702-bbf49a5b030a,kiddywink.xyz,available,2.79,17.29,high,low,9,namesilo,,
 30e0b528-818b-4316-803d-c4b75ff87759,herpetologist.xyz,available,,,high,low,13,,,
 16a2ddf2-efe6-4087-8992-7f3f6a62f1d1,ruining.xyz,available,12.3,11.2,high,low,7,cloudflare,,
@@ -53,7 +59,8 @@ a706b440-94c8-4f25-8844-e644efabce47,sentiency.xyz,available,2.79,17.29,high,hig
 84ad591e-0085-4369-b3cf-0cbec9815930,kambroo.xyz,available,1.79,17.29,high,high,7,namesilo,,
 5e238c72-7d4e-44ee-9614-db7af526de53,supermosque.xyz,available,1.25,14.45,high,low,11,dynadot,,
 1daa0700-b113-400e-a304-51f33bb724e8,wakeboarding.xyz,resell,,,high,low,12,,,
-a0824f7b-3ca1-40d7-a95e-e16b7cae72ae,duplications.xyz,available,2.04,14.21,high,high,12,porkbun,,
+a0824f7b-3ca1-40d7-a95e-e16b7cae72ae,duplications.xyz,available,1.79,17.29,high,high,12,namesilo,,
+e3b72e30-f1a3-4878-9b17-95c0ca10adda,speaker.xyz,resell,,,high,low,7,"Chengdu West Dimension Digital Technology Co., Ltd.",26/10/2015 00:39,26/10/2027 23:59
 8d91ecaf-a1ff-4bf6-ad0a-23263d8c796c,synchrony.xyz,resell,,,high,low,9,Dynadot Inc,01/03/2019 18:32,01/03/2027 23:59
 1ab6784b-744d-48f8-8e74-2f76756b14e4,goalkicker.xyz,available,1.99,14.45,high,low,10,dynadot,,
 40eb0137-4c70-4005-b495-8b8371e4dd30,nonno.xyz,available,,,high,medium,5,,,
@@ -86,12 +93,14 @@ f34f7159-821a-456d-8670-a5ce8396d6ed,monitory.xyz,resell,,,high,low,8,Alibaba Cl
 88ae527b-e310-4954-9936-13e7752dd8d7,grouped.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/03/2024 00:06,02/03/2027 23:59
 d4c45ee7-3ee6-4a08-a1ce-c262a2a5c2e3,courier.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",03/06/2014 02:11,03/06/2027 23:59
 845b363b-b9f2-455a-be13-5a5925257413,carry.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",02/06/2014 17:32,02/06/2027 23:59
+b3f9f208-1cd0-4d96-8c14-9f72b4441769,euromember.xyz,resell,,,high,high,11,"GMO Internet Group, Inc. d/b/a Onamae.com",06/07/2026 14:50,06/07/2027 23:59
 a0e6552b-c95f-4ddd-ba2a-efc1c72b10ea,auxin.xyz,resell,,,high,low,5,Unstoppable Domains Inc.,30/04/2026 01:16,30/04/2027 23:59
 b27142a4-9524-46d4-b4df-03c5a14a6b47,toh.xyz,resell,,,high,low,3,,,
 906e38e8-b883-4571-8e31-13c90292a096,ami.xyz,available,,,high,low,3,,,
 c586c2c5-9dde-4bf7-ae1b-33a3c8eafc24,skewedly.xyz,available,,,high,high,8,,,
 d1227bf4-29b9-454d-ace5-69816ef8e7f4,soupcon.xyz,available,2.04,14.21,high,high,7,porkbun,,
 e29ad472-884d-40c8-9f7b-0e92e0ffa332,interlard.xyz,available,,,high,low,9,,,
+7a580c7a-0096-4ebd-a55c-d94f668859b0,outdistance.xyz,resell,,,high,low,11,,,
 90f66fad-af81-4368-92ba-dbd0f5f0d95d,apron.xyz,resell,,,high,low,5,Dynadot Inc,23/03/2018 17:22,23/03/2028 23:59
 7bfcb033-3867-463b-b81e-44ab5e1f630b,computation.xyz,resell,,,high,low,11,,,
 5d693d86-96bb-4e60-80a8-18f46860f6ab,escalation.xyz,resell,,,high,low,10,,,
@@ -100,6 +109,7 @@ d03c6ad7-3dac-4808-b8d4-2c4ce5fb76c1,pyracantha.xyz,available,2,21.48,high,high,
 19a6de8c-3456-4082-b419-0b9a58ec882d,mousey.xyz,resell,,,high,low,6,Unstoppable Domains Inc.,30/01/2026 20:45,30/01/2027 23:59
 e694e508-851b-47f6-9090-953852c44f51,neutrality.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",04/07/2021 11:04,04/07/2027 23:59
 7033530e-5eb3-459a-a689-544b6922487e,septa.xyz,resell,,,high,low,5,,,
+f9500da4-c12b-4fb8-9b84-c3bcf0be3219,iodate.xyz,available,13.5,13.5,high,low,6,cloudflare,,
 41a11c67-9b6c-4f69-b73b-23f97b864d54,oaks.xyz,resell,,,high,low,4,Dynadot Inc,18/04/2020 23:37,18/04/2028 23:59
 5de86cff-f432-41aa-a5ef-f440f38662a0,reglue.xyz,available,1.79,17.29,high,low,6,namesilo,,
 26eaaac6-7a0a-47e9-aeff-13d81dd16bc2,surges.xyz,resell,,,high,low,6,,,
@@ -116,6 +126,7 @@ ca3c6b0b-433f-465d-8ec3-ab79daac44d3,glimmering.xyz,resell,,,high,low,10,,,
 6bb19100-f4ac-45d5-8b29-433147910f11,scuttles.xyz,available,,,high,low,8,,,
 9f7d5573-c79d-4dc8-8516-c85692289f72,newsjacking.xyz,available,,,high,low,11,,,
 446811b6-cbb2-4a50-94db-6b048482a4ba,mammogram.xyz,available,,,high,low,9,,,
+4fa19a67-2dbb-4698-a34c-8d0c27f8f70f,melodica.xyz,resell,,,high,medium,8,"Chengdu West Dimension Digital Technology Co., Ltd.",02/11/2026 04:41,02/11/2027 23:59
 72bb27b8-23bb-4009-a218-126f261efee1,stooped.xyz,available,12.3,11.2,high,low,7,cloudflare,,
 db0c42f6-1ea3-44cb-b9ce-0fe3522c2720,glamorize.xyz,available,2.79,17.29,high,low,9,namesilo,,
 b61a401f-a169-40e2-bc14-31d4baa5bdea,queering.xyz,available,5,14.21,high,high,8,unstoppable,,
@@ -123,10 +134,12 @@ b61a401f-a169-40e2-bc14-31d4baa5bdea,queering.xyz,available,5,14.21,high,high,8,
 88c77941-6a32-47b7-bf8f-b36305867a40,establishing.xyz,resell,,,high,low,12,,,
 ca700661-1e39-4733-bd11-49bef6bd3143,downiness.xyz,available,0.99,16.99,high,high,9,godaddy,,
 7d5a1f2e-f9fa-410d-9953-b92bc51c2322,soups.xyz,resell,,,high,low,5,TLD Registrar Solutions Ltd.,25/07/2014 14:59,25/07/2030 23:59
+1b434c90-a71c-41e9-b822-effeec549603,vroom.xyz,resell,,,high,medium,5,"GoDaddy.com, LLC",06/05/2024 01:06,06/05/2028 23:59
 adadf128-0ca1-400e-891e-cc54206356f4,propulsor.xyz,resell,,,high,low,9,,,
 574d45ef-eb87-4a47-b5b1-9cb82812ee3a,vajacial.xyz,available,13.5,13.5,high,low,8,cloudflare,,
 2b1762cb-e45a-4286-aa23-ebc5766ad187,recession.xyz,resell,,,high,low,9,Interstellar Registrar Limited,17/04/2022 17:23,17/04/2028 23:59
 243b0e30-821f-403d-8120-56294321f6bd,signatories.xyz,available,2,21.48,high,low,11,namecheap,,
+73b0009f-d06e-4bae-b9bd-e5f7e564cfb3,strength.xyz,resell,,,high,medium,8,"GoDaddy.com, LLC",22/02/2024 15:09,22/02/2027 23:59
 3beeeb45-531f-4afb-ab2d-26d7d1d40223,frenchifying.xyz,available,,,high,low,12,,,
 2eafb76a-f76c-479c-a1c1-72bca9b7fdc8,elegize.xyz,available,2.79,17.29,high,high,7,namesilo,,
 ec3474f0-6996-4141-beec-1c443fe0af3f,evolutionarily.xyz,available,,,high,high,14,,,
@@ -135,6 +148,7 @@ ec3474f0-6996-4141-beec-1c443fe0af3f,evolutionarily.xyz,available,,,high,high,14
 5ee73518-800b-46de-b9c3-a6064ad246c8,drug.xyz,resell,,,high,low,4,Porkbun LLC,05/10/2017 06:33,05/10/2027 23:59
 44662e6a-c8bf-44da-8c61-11a52558bcca,anechoic.xyz,available,2.06,13.97,high,low,8,spaceship,,
 d6f836c4-5845-41ca-8796-b140216a3f91,cmt.xyz,resell,,,high,low,3,,,
+e622cf83-2b1a-43c3-9f74-5db135c206ea,inland.xyz,resell,,,high,low,6,Dynadot Inc,10/02/2020 22:45,10/02/2028 23:59
 80ce6f28-06dd-4c0d-9148-6f4439bec573,overpoise.xyz,available,5,,high,low,9,unstoppable,,
 337f38b7-302d-4989-8395-6bee9f751fe5,auspices.xyz,available,2,21.48,high,low,8,namecheap,,
 cba5c901-9d92-4485-9802-baaea3b84871,attuned.xyz,resell,,,high,low,7,,,
@@ -147,18 +161,23 @@ b7b4ee31-d804-4845-9411-af5da7931431,glamped.xyz,available,12.3,11.2,high,low,7,
 568d64dd-7667-41cf-a5b1-2987965d479d,radon.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",02/06/2014 17:37,02/06/2027 23:59
 56953853-44c1-4ce5-8ac1-99a685b9da22,thruway.xyz,resell,,,high,low,7,,,
 10bd57d7-2007-4273-8642-e32a552478bc,yokozuna.xyz,resell,,,high,low,8,,,
+fe9be2d5-551e-4db8-ba13-e3de329d7648,unisex.xyz,resell,,,high,low,6,,,
 0131221f-84ab-4eaf-9917-f6976b9346f8,metoprolol.xyz,available,5,14.45,high,low,10,unstoppable,,
+794beb45-3bf5-482a-82ed-f73e23216fe1,greenbottle.xyz,resell,,,high,high,11,Dynadot Inc,08/06/2026 06:30,08/06/2027 23:59
 4d9e12a4-c9da-4e8d-8d4d-4a8a2d19eb90,attainable.xyz,available,,,high,low,10,,,
 f5dc64bc-538f-4392-aa82-c016692d8a15,gabby.xyz,resell,,,high,low,5,,,
 d4861ad3-742e-42fa-9a26-eca0044f3da2,worktable.xyz,resell,,,high,low,9,,,
 7b051eb7-d576-4091-bb2e-91965a21ef2a,ame.xyz,resell,,,high,low,3,,,
 e17d3055-b144-4924-aa65-0b90dd84c475,planets.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 16:34,02/06/2027 23:59
 d6916eff-9ade-4cc1-919b-f30a51b081df,appetizingly.xyz,available,2.06,13.97,high,high,12,spaceship,,
+652fc7e4-d011-4cbb-a396-471036153762,bywords.xyz,resell,,,high,high,7,"GMO Internet Group, Inc. d/b/a Onamae.com",05/11/2026 05:22,05/11/2027 23:59
 b9e089c4-a0ee-4a75-8f0f-ba654c579e7c,pendant.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 17:37,02/06/2027 23:59
 eb0810bf-37d0-423b-b2ed-04a9f00bdd56,plantae.xyz,resell,,,high,low,7,,,
 455fd407-2135-4fab-b356-0dfd09368cc8,chairwomen.xyz,available,,,high,low,10,,,
+a0a3cb1c-8cb6-44b4-ac23-3670cbbd190a,jellyroll.xyz,resell,,,high,low,9,,,
 c4225896-0d9d-4490-a384-d4eeeae976e2,philosophic.xyz,available,,,high,low,11,,,
 1dde8ea2-1a49-417f-99c6-5448876c592f,title.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",03/06/2014 02:11,03/06/2027 23:59
+e7519753-0b41-44c8-ac55-fb4224b840ae,speedpaint.xyz,available,5,14.45,high,low,10,unstoppable,,
 7bf092aa-4cb0-4d76-8865-b0eec7b93ee7,durometer.xyz,available,5,,high,low,9,unstoppable,,
 317c75b1-58c2-4953-8b16-0c3ccf7a3101,hysa.xyz,resell,,,high,low,4,,,
 b4d9b94f-2309-425f-9175-a388dea3e884,jolty.xyz,resell,,,high,low,5,"GMO Internet Group, Inc. d/b/a Onamae.com",03/02/2026 03:49,03/02/2027 23:59
@@ -178,6 +197,7 @@ e385a89a-079a-4c1d-ad0e-94e15aad544b,foundational.xyz,resell,,,high,low,12,,,
 2ab63d7b-f75c-4215-8132-468da002c0d7,athanor.xyz,resell,,,high,low,7,West263 International Limited,20/09/2020 20:45,20/09/2028 23:59
 9fdc9c91-af36-4e24-83a0-d4b7fa039aa5,repositor.xyz,available,5,,high,low,9,unstoppable,,
 ff7597f2-b80f-44a4-8b8a-600ecf00acf4,agitate.xyz,resell,,,high,low,7,,,
+5d0b8552-6855-4124-a816-c8a0e218b7e0,recovered.xyz,resell,,,high,low,9,West263 International Limited,27/12/2020 04:26,27/12/2028 23:59
 20e4b645-f66a-4cc7-a961-645ec391246c,inclusion.xyz,resell,,,high,low,9,Dynadot Inc,14/03/2022 19:42,14/03/2028 23:59
 de42a24e-39ea-4e28-9988-5ce24f8047fd,sarcasm.xyz,resell,,,high,low,7,West263 International Limited,20/06/2021 17:55,20/06/2028 23:59
 777d709a-4766-4f28-9ec1-7f78ae7b9967,impeccant.xyz,available,12.3,11.2,high,low,9,cloudflare,,
@@ -186,9 +206,11 @@ f64215b9-78ab-4e0f-96e0-c14515ca8af6,nether.xyz,resell,,,high,low,6,,,
 a8dfdd04-bb2f-4d89-b68e-d96f783fcb2e,inhalant.xyz,available,5,20.99,high,low,8,unstoppable,,
 74204286-1651-4820-8131-a9c0566d4870,ascription.xyz,resell,,,high,low,10,"NameCheap, Inc.",01/03/2026 10:34,01/03/2027 23:59
 84758d81-ecff-420a-a54b-e98fbc45fdd6,substantiation.xyz,available,,,high,medium,14,,,
+f341cfc8-b232-4676-a767-359d23b162d7,have.xyz,resell,,,high,low,4,"Chengdu West Dimension Digital Technology Co., Ltd.",05/04/2019 00:17,05/04/2027 23:59
 6f46f1e7-3f42-487c-a4c9-6aedafe4d981,moony.xyz,resell,,,high,low,5,Dynadot Inc,29/12/2023 01:02,29/12/2028 23:59
 418532aa-dbe1-413e-a32d-509601b3297d,sheykh.xyz,available,2.79,17.29,high,low,6,namesilo,,
 8dbfa1f4-9868-4f4d-8d28-4ebe12735e4f,tdc.xyz,resell,,,high,low,3,,,
+ff712ff4-e217-4bf4-9420-dc68ee750846,minimum.xyz,resell,,,high,low,7,Dynadot Inc,11/01/2019 09:31,11/01/2028 23:59
 5ee20674-6fcb-4ca2-8c22-777497462f19,quantity.xyz,resell,,,high,low,8,TLD Registrar Solutions Ltd.,04/08/2014 07:37,04/08/2029 23:59
 b8d42131-70d6-45f5-9f1d-72ee10ea67eb,nucleolar.xyz,available,1.5,21.48,high,low,9,namecheap,,
 c245823f-5fb5-4e35-831f-f947d6813e86,peacenik.xyz,available,2,21.48,high,low,8,namecheap,,
@@ -199,6 +221,8 @@ eab855c5-990d-49aa-8e95-8612229b11eb,cya.xyz,resell,,,high,low,3,"GoDaddy.com, L
 53656d3e-8c43-48a2-9294-aca302385769,laccase.xyz,available,5,,high,high,7,unstoppable,,
 bb7a44e7-52f9-4ae3-a444-526515a19c42,feeble.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",02/06/2014 17:07,02/06/2027 23:59
 f711054f-953d-497e-a5d5-dade8cf2bc5f,haematinic.xyz,available,5,,high,high,10,unstoppable,,
+510c3d89-fd52-4346-85c6-0254150d270b,godfamily.xyz,resell,,,high,high,9,"GMO Internet Group, Inc. d/b/a Onamae.com",08/10/2026 16:10,08/10/2027 23:59
+3302fbb9-40b5-4721-9412-128dc9c27197,eyehole.xyz,resell,,,high,high,7,"GMO Internet Group, Inc. d/b/a Onamae.com",02/10/2026 07:14,02/10/2027 23:59
 bcf5d4ed-cccf-4146-b2f5-2c7d1dd48cdb,sienna.xyz,resell,,,high,low,6,,,
 b059cf94-fbad-4c30-852b-1ca9b55dad27,naturality.xyz,resell,,,high,low,10,,,
 096081a0-cdc7-4303-991e-5307e327befa,subarytenoid.xyz,available,,,high,low,12,,,
@@ -222,7 +246,7 @@ a2ac7dd2-7cd5-4cd0-8274-4eac5b42d35a,adaptogen.xyz,resell,,,high,low,9,"GoDaddy.
 3c435caa-8b16-4d34-86e4-cbed9f2b3784,reinforce.xyz,resell,,,high,low,9,,,
 ae7f4bf5-5d42-46c9-a342-0fc69e66a14f,drag.xyz,resell,,,high,low,4,Dynadot Inc,11/11/2017 17:02,11/11/2028 23:59
 b2f217c9-e47f-4890-934d-3dc3047f0d0d,quangoland.xyz,available,,,high,high,10,,,
-b17bb7af-4822-4e21-8a09-9babd0cf8564,intermit.xyz,available,,,high,medium,8,,,
+b17bb7af-4822-4e21-8a09-9babd0cf8564,intermit.xyz,available,1.79,17.29,high,low,8,namesilo,,
 9387dc47-3d7e-490c-b351-7fae4c562058,blazer.xyz,resell,,,high,low,6,Dynadot Inc,12/05/2021 23:54,12/05/2028 23:59
 78ef983f-6639-4c9f-8288-9449b5bf8e48,ajitsuke.xyz,available,2.79,17.29,high,low,8,namesilo,,
 1c1bdb18-8396-4111-b2c5-70f2bcbbc699,primula.xyz,resell,,,high,low,7,,,
@@ -243,6 +267,7 @@ e959517c-3cc3-4a11-936b-758a811743a2,wheatflake.xyz,available,2.79,17.29,high,hi
 c8dc2f0a-3e59-4c8a-89b5-1ebffdccb589,repenting.xyz,available,2.79,17.29,high,high,9,namesilo,,
 b5dd7039-8a6d-4772-ac91-024daae27660,arui.xyz,resell,,,high,low,4,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),06/03/2026 14:06,06/03/2027 23:59
 fb478b9a-eb5b-48ad-8c31-ca48a2fd4263,ssg.xyz,premium,207.2,207.2,high,low,3,spaceship,,
+64d046e3-3838-4aed-a353-2117387c55b3,attending.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",05/11/2021 10:51,05/11/2027 23:59
 eda79406-1001-4a89-87a7-eac094eedcae,differed.xyz,available,2.79,17.29,high,low,8,namesilo,,
 1aeb7a59-d00d-4196-b59c-114d119e2883,tna.xyz,resell,,,high,low,3,,,
 265124f0-791f-4e85-b92c-1f290e677351,anglicized.xyz,available,12.3,11.2,high,high,10,cloudflare,,
@@ -257,10 +282,12 @@ c3b68ddd-6595-4267-9f07-daf0029c566e,vulture.xyz,resell,,,high,low,7,,,
 402f3a30-6392-4d17-bd92-93bc2d36fa80,arcadia.xyz,resell,,,high,low,7,Dynadot Inc,03/11/2017 08:58,03/11/2030 23:59
 3e7cbce3-9ad1-420b-9558-101c091702c0,tattooists.xyz,available,,,high,medium,10,,,
 7ac3e577-55e8-4707-8aba-fffcd2fa6a71,jiminy.xyz,resell,,,high,low,6,,,
+0f9696c3-4fc7-45ad-8146-519bb825beb1,wrap.xyz,resell,,,high,low,4,"GoDaddy Corporate Domains, LLC",05/06/2014 04:33,05/06/2027 23:59
 50c675c7-7a23-41f7-ba0b-c4f808a7dba0,sensuall.xyz,available,2.79,17.29,high,high,8,namesilo,,
 b5b435c2-bef9-4ced-86f5-f99d3ee44c22,vegiburger.xyz,available,1.5,21.48,high,low,10,namecheap,,
 445ed829-59a3-4d44-a481-603c99a42cfe,comusnavcent.xyz,available,,,high,high,12,,,
 f7e36808-7d8d-44c6-9f58-7e4c7c122699,forgiven.xyz,available,,,high,low,8,,,
+214afc36-5eeb-452a-ac4f-3586ebe30569,regular.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 16:33,02/06/2027 23:59
 4b4729eb-9685-47f4-9210-627589996673,mattie.xyz,resell,,,high,low,6,,,
 adcd08ed-af2b-43c5-9edf-658754de883d,wedgie.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",07/03/2023 12:56,07/03/2027 23:59
 beb7e88e-47ab-49a3-81fc-8f9f171e1cad,smudginess.xyz,available,,,high,low,10,,,
@@ -270,6 +297,7 @@ a16f08d5-ed46-4ffa-9dd1-8d3fe7736301,forthbear.xyz,available,2.06,13.97,high,hig
 fa39e389-734d-4db2-998b-9c1795d22b9c,forehead.xyz,resell,,,high,low,8,Automattic Inc.,27/05/2021 18:09,27/05/2031 23:59
 8f9b8089-0945-4fcf-98a2-d9e2893e3734,inerrable.xyz,available,2.06,13.97,high,low,9,spaceship,,
 47d041e5-c4d7-4f32-8204-9eeaa5c11650,classward.xyz,available,,,high,low,9,,,
+910f896d-3d11-4852-a51c-0b476a10b00a,versicle.xyz,available,1.79,17.29,high,low,8,namesilo,,
 3527235a-54d9-48fc-b109-d855f6a0cff5,merengue.xyz,resell,,,high,low,8,,,
 cdabb2eb-7eb4-4f1a-bce2-cb17653b5ae7,rfd.xyz,resell,,,high,low,3,,,
 09afbe78-5777-4efe-97ab-bfe1d9104a07,cgi.xyz,premium,1000.5,,high,low,3,unstoppable,,
@@ -307,10 +335,12 @@ f1182322-086c-4c30-b9bd-045ab4a09979,puckball.xyz,available,1.99,14.45,high,low,
 60797251-adb1-4c98-bf7e-42ee7d7bb49b,hydrokinetic.xyz,available,1.5,21.48,high,low,12,namecheap,,
 81ed4140-6585-4d18-bf7f-f83fafacc368,balloonless.xyz,available,,,high,low,11,,,
 356f65a1-1377-4da8-850d-bc06cc051c83,exultant.xyz,resell,,,high,low,8,"Spaceship, Inc.",27/05/2026 20:32,27/05/2027 23:59
+024c27c5-705a-44f6-86bc-59ba7186b003,cellphone.xyz,resell,,,high,low,9,Dynadot Inc,02/06/2014 16:17,02/06/2029 23:59
 3d80a4b1-11b1-4df5-8092-bd150a23ab3a,assayer.xyz,available,2.79,17.29,high,low,7,namesilo,,
 87535d5e-89bd-44fd-a40f-e299b9237ba9,peekaboo.xyz,resell,,,high,low,8,,,
 8801b936-9090-48af-aec0-5f5cebb6407f,abirritates.xyz,available,,,medium,low,11,,,
 26eb78f5-5397-4fc2-85a2-698575256c8d,unh.xyz,resell,,,high,low,3,,,
+5bf1c7a9-ddf8-43d8-8489-7fc0d6e2ae10,present.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 17:38,02/06/2027 23:59
 9ef7917d-09e2-439d-9ab1-63b47c8d5c8a,televises.xyz,available,,,high,low,9,,,
 088d27f4-20d3-4b07-ab58-0261e9b57494,gta.xyz,resell,,,high,low,3,,,
 0ecdb72a-a016-4b8b-95fe-892d96a59158,electricians.xyz,resell,,,high,low,12,Dynadot Inc,17/08/2020 00:56,17/08/2028 23:59
@@ -322,12 +352,15 @@ e6650d5d-bc1f-45f4-aece-5c545ea373a5,autofocus.xyz,resell,,,high,low,9,West263 I
 bddbe90d-6d4c-408e-af0f-488470da9f29,fenugreek.xyz,resell,,,high,low,9,,,
 865fbb22-d6c0-44b4-84f6-85c1d95bc270,wavefunction.xyz,resell,,,high,low,12,,,
 3bc8e276-8e66-4de1-95a8-e45e3fc8bc12,palpation.xyz,available,2.06,13.97,high,low,9,spaceship,,
+6e00790a-ec4d-4812-bf25-8d66542c2a9b,conscious.xyz,resell,,,high,medium,9,"GoDaddy.com, LLC",02/06/2014 16:59,02/06/2027 23:59
 4d6ddefe-e51b-489c-8ba0-55cb1eecfe36,protectress.xyz,available,2.79,17.29,high,low,11,namesilo,,
 2c37df89-81b7-4f3a-9880-79dd3b1c5ead,msec.xyz,resell,,,high,low,4,,,
 ef0c6a17-2ba8-437c-828e-0effa1f0f72f,recommender.xyz,resell,,,high,low,11,,,
 f06b4753-cfc6-4bf3-80aa-96b8f0c3e5c3,interning.xyz,available,,,high,low,9,,,
 cb7b01c7-1cd9-4dc2-a174-5d239408cd69,comfort.xyz,resell,,,high,low,7,Dynadot Inc,16/11/2018 03:11,16/11/2030 23:59
+279aecac-655a-46e0-9fe6-e2a2c3c9cc94,dozen.xyz,resell,,,high,low,5,Dynadot Inc,17/09/2016 18:37,17/09/2028 23:59
 11106f53-51f9-44a4-a51b-70411fa01af6,modulation.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",14/02/2022 00:48,14/02/2028 23:59
+ae06da50-7e98-4562-b5db-207b7825f2f7,cool.xyz,resell,,,high,low,4,"Sav.com, LLC",04/11/2021 08:21,04/11/2027 23:59
 fda4c4e0-b206-4efd-a352-7f6b97f4857b,filmdom.xyz,available,2.79,17.29,high,low,7,namesilo,,
 148eed97-19f9-46e0-98f0-9bd3498b7c51,wsop.xyz,resell,,,high,low,4,,,
 ec562fab-c149-4b3f-9c5c-3650284ad678,curried.xyz,available,2.06,13.97,high,low,7,spaceship,,
@@ -344,6 +377,8 @@ ebb575fc-8e85-4212-bada-1094e52cd047,australs.xyz,available,,,high,low,8,,,
 69465629-2a75-407f-9196-d50fae98ddfe,piefaced.xyz,available,,,high,high,9,,,
 e07b65bd-ca8e-4135-aa1a-ec40e5f6ee2b,firmly.xyz,resell,,,high,low,6,West263 International Limited,04/10/2020 21:41,04/10/2028 23:59
 6e1896ea-b107-47b7-a5f1-8785868f5115,pls.xyz,premium,1000.5,1107,high,low,3,unstoppable,,
+7d79d42c-632f-4c2d-ba76-4b24eb1698ad,ladyfinger.xyz,available,1.29,14.21,high,low,10,porkbun,,
+cc42de9b-460b-4c2c-9712-766f08e5506e,counselor.xyz,resell,,,high,low,9,Dynadot Inc,23/03/2019 18:54,23/03/2028 23:59
 de0c25ac-5d92-492e-86bc-529c58a0bb26,furlongs.xyz,resell,,,high,low,8,,,
 e16f43bd-9d98-4b55-b61f-61a4620a6e44,nonweather.xyz,available,,,high,high,10,,,
 b1933341-44e3-4457-ab57-8f79f3acbeb8,eosinophilia.xyz,available,2.06,13.97,high,low,12,spaceship,,
@@ -357,26 +392,31 @@ d6d81d29-6013-4768-8e78-b59430f3e2d1,simile.xyz,resell,,,high,low,6,"Sav.com, LL
 25fbf762-fb3a-431d-af2c-6fb195adb8fc,semaphore.xyz,resell,,,high,medium,9,,,
 e3591292-1661-4c73-b636-c7c4915dc62f,conterminous.xyz,available,,,high,high,12,,,
 e2ad4e20-5310-4d9c-b9b0-b3acc53eaeb4,blonde.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",02/06/2014 16:51,02/06/2027 23:59
+89b2cabb-dd89-4581-aba6-0529904eb839,summit.xyz,resell,,,high,medium,6,"GoDaddy.com, LLC",02/06/2014 17:36,02/06/2027 23:59
 1ff5bc53-55a5-48b4-899c-82f9fb81dbed,fanciable.xyz,available,2.06,13.97,high,high,9,spaceship,,
 337f5a4f-b06b-40ee-867e-6a9ba305d95a,memorably.xyz,resell,,,high,low,9,"GMO Internet Group, Inc. d/b/a Onamae.com",10/05/2026 22:51,10/05/2027 23:59
 42761a0a-7fe5-4023-836f-b805330b9b5f,salix.xyz,resell,,,high,low,5,,,
 07516403-4145-4bee-b166-7a380092afc2,yeasty.xyz,available,2.06,13.97,high,low,6,spaceship,,
 d05960df-077a-457d-942b-0d1483297c46,magnesium.xyz,resell,,,high,low,9,West263 International Limited,19/01/2020 14:48,19/01/2028 23:59
 c2185e04-c0b7-4b2a-aecb-edad66f7f40f,girlier.xyz,available,,,high,low,7,,,
+f0036a97-fd9f-486d-95d0-1795fd205a5a,oat.xyz,resell,,,high,low,3,Porkbun LLC,03/12/2021 10:19,03/12/2027 23:59
 d9f44fb1-e649-4fb6-9f0d-2afa59e8f422,sleepiest.xyz,available,,,high,low,9,,,
 b4faf654-d4e1-4cf9-99f4-17f7c14e2144,scoreline.xyz,resell,,,high,low,9,,,
 820bd018-8b36-489d-852f-f71edcda4ce4,callas.xyz,available,,,high,low,6,,,
+12476469-4c0d-488b-bcf1-b4cea9295976,urea.xyz,resell,,,high,low,4,Dynadot Inc,03/04/2020 03:03,03/04/2028 23:59
 d82fac91-a308-442e-b062-931e3e8f96ee,lig.xyz,resell,,,high,low,3,,,
 65b02d4c-fc74-423f-b47d-6f816c4eb04f,outflanks.xyz,available,,,medium,low,9,,,
 c5619feb-b37e-45ec-bd65-37600cbdb57e,seep.xyz,resell,,,high,low,4,,,
 155fb641-afb7-437a-bd00-376053b56c2d,chevy.xyz,resell,,,high,low,5,,,
 f94260d6-d6b8-4790-ac55-d255580c6ac8,spidey.xyz,resell,,,high,low,6,,,
+f4b65c81-53fb-49a2-acba-572acd5586c3,evident.xyz,resell,,,high,medium,7,Dynadot Inc,26/04/2021 08:40,26/04/2028 23:59
 5b336dc2-4520-4735-8dc1-14c8b7f4c05f,regularity.xyz,resell,,,high,low,10,,,
 45a27ce1-8851-485a-8d51-56a4a8de0894,sitrep.xyz,resell,,,high,low,6,"Chengdu West Dimension Digital Technology Co., Ltd.",23/04/2026 15:06,23/04/2027 23:59
 88ad8e2e-23b0-40a9-8978-30ece1288b46,geospatial.xyz,resell,,,high,low,10,,,
 8a3a8b02-e953-4e65-8470-7434b5a09f86,hajji.xyz,resell,,,high,low,5,,,
 d91bd5e3-4c25-403e-b92f-d4f357b797be,grandfatherly.xyz,available,2,21.48,high,high,13,namecheap,,
 20aad372-063c-4ea8-9a4f-621220c9b5da,humungous.xyz,available,2.79,17.29,high,low,9,namesilo,,
+3417d532-ae30-473b-991e-2e6225979d2d,pinking.xyz,resell,,,high,high,7,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),25/09/2026 05:27,25/09/2027 23:59
 2c18f8a3-3da8-4602-b10b-612640e6d74f,luckiest.xyz,resell,,,high,low,8,,,
 454cc46b-4e42-47b7-ad92-5e2012372509,hurray.xyz,resell,,,high,low,6,,,
 35f24371-acfc-45b5-8b2d-beced9497f82,unip.xyz,available,,,high,low,4,,,
@@ -386,6 +426,7 @@ a5d42510-2b21-4ec1-935d-02fa862a01ff,tci.xyz,resell,,,high,low,3,,,
 d9499f1f-cec3-4978-8978-498745f05151,kerchoo.xyz,available,1.5,21.48,high,high,7,namecheap,,
 6248cec0-45af-48c5-bc05-e5ca4aecdcec,ditelosomic.xyz,available,1.5,21.48,high,low,11,namecheap,,
 5c866e59-9fc3-4294-bc7b-2e1905ecc901,lxviii.xyz,available,1.99,14.45,high,low,6,dynadot,,
+add5fb27-8db3-4a3f-b80f-7ae04c712d1e,solution.xyz,resell,,,high,low,8,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),20/08/2018 08:15,20/08/2034 23:59
 ebafa364-06d0-4f00-9cef-9f2b35624865,boob.xyz,resell,,,high,low,4,"Spaceship, Inc.",03/11/2019 01:55,03/11/2027 23:59
 26ffa38d-bf6a-4eeb-85aa-d52e9cc4f4f7,opalware.xyz,available,,,high,low,8,,,
 83c7e14e-7b31-4ec0-8600-10d7a81184dc,biodynamics.xyz,resell,,,high,low,11,,,
@@ -400,6 +441,7 @@ cc9cc6ce-1a84-46ff-92f5-139cd230a7de,tippy.xyz,resell,,,high,low,5,"GoDaddy.com,
 c7b3214b-c806-4d64-a521-3f04e8d9e495,secureness.xyz,resell,,,high,low,10,"GMO Internet Group, Inc. d/b/a Onamae.com",10/09/2026 04:33,10/09/2027 23:59
 41f4f1da-ca06-442b-98f3-0ebe072812b6,exercisers.xyz,available,,,high,low,10,,,
 a5d8e988-42c2-453f-b488-c82ac1a12aa6,aerate.xyz,resell,,,high,low,6,Unstoppable Domains Inc.,05/02/2022 02:12,05/02/2027 23:59
+fe318dbd-6c81-4cfb-9a3f-408f7fe910b2,kingcup.xyz,resell,,,high,high,7,"GMO Internet Group, Inc. d/b/a Onamae.com",08/09/2026 15:56,08/09/2027 23:59
 73b89acf-6135-4dd1-83d4-a88c89e8f734,waitee.xyz,available,0.99,16.99,high,high,6,godaddy,,
 f602cb46-2386-4d7f-a4f9-8f0e6bab3941,prefabricated.xyz,available,,,high,low,13,,,
 27a0e581-2863-4491-8e6d-97cec92c6ca5,useless.xyz,resell,,,high,low,7,,,
@@ -407,6 +449,7 @@ f602cb46-2386-4d7f-a4f9-8f0e6bab3941,prefabricated.xyz,available,,,high,low,13,,
 8173d085-df64-40f8-bba4-85b91d4f5ec7,milkbars.xyz,available,,,high,low,8,,,
 502c08df-5863-4eb7-8bf1-1ea2eb9a31a8,transactions.xyz,resell,,,high,low,12,,,
 a7c7b033-9f4c-4e57-be79-2b52ceae97a9,busfares.xyz,available,,,medium,low,8,,,
+90befd29-b27c-43db-84fc-c11722ce62fd,robots.xyz,resell,,,high,medium,6,"GoDaddy.com, LLC",02/06/2014 17:37,02/06/2027 23:59
 24beacd8-b485-4347-b0b2-e04dbd2e95e2,innocuously.xyz,available,,,high,medium,11,,,
 62fe621a-136e-4f04-98aa-1484fe0d46ac,oppressive.xyz,available,2,21.48,high,low,10,namecheap,,
 30b03759-eef3-46bb-8691-342fc9afe86f,orbe.xyz,resell,,,high,medium,4,,,
@@ -414,6 +457,7 @@ a7c7b033-9f4c-4e57-be79-2b52ceae97a9,busfares.xyz,available,,,medium,low,8,,,
 c613f287-2892-46b3-b457-7fdb4b378d46,satyagraha.xyz,resell,,,high,low,10,,,
 b1349416-6475-4cda-89e7-2ee9f6b69612,fairing.xyz,resell,,,high,low,7,Dynadot Inc,04/05/2026 09:17,04/05/2027 23:59
 972ef5f6-6aa4-4991-a8e1-e5c5e6690b31,sheepshearing.xyz,available,,,high,high,13,,,
+a6e17772-3654-45a7-8cd5-91915304f67d,conversion.xyz,resell,,,high,low,10,Dynadot Inc,18/08/2017 12:59,18/08/2029 23:59
 7e2961b3-ce95-4e30-943a-90f6f81c67ee,entail.xyz,resell,,,high,low,6,,,
 fdb75899-7f84-438a-a36f-eac5c7f1a98e,immobiliser.xyz,available,,,high,medium,11,,,
 0930c4ad-cb2c-41b2-adb0-c11f5c88b04b,houndsberry.xyz,available,,,high,high,11,,,
@@ -424,12 +468,16 @@ d1b80dba-5214-4431-985c-77b476b2f2c9,monologist.xyz,available,2.79,17.29,high,lo
 9f246707-5aca-496d-8ef9-1f8a1f227dba,wuv.xyz,resell,,,high,low,3,,,
 a028bf38-49be-4915-85e2-e0f8c8c195b6,mayordomo.xyz,resell,,,high,low,9,Dominet (HK) Limited,01/05/2026 03:32,01/05/2027 23:59
 29466de6-9385-430c-a2e3-a145e9c3a3f3,ironheads.xyz,available,5,,high,high,9,unstoppable,,
+067b3d37-841c-41a6-a767-b8b586f5ffdb,concretise.xyz,available,5,,high,low,10,unstoppable,,
+563ca33f-0df5-4b90-bdf8-ca0cca0f8314,sunna.xyz,resell,,,high,low,5,,,
+3158e776-222b-43db-9009-b7c49d8dbfc8,gibson.xyz,resell,,,high,low,6,"Spaceship, Inc.",07/04/2022 00:02,07/04/2028 23:59
 9e67da5a-44f0-4f5e-9a9d-0a47151def23,moss.xyz,resell,,,high,low,4,,,
 2ede69b7-5bdf-441e-80f9-e81c4f4feeb0,nonjudgmentally.xyz,available,,,high,high,15,,,
 88be51b0-40d0-4403-802d-ae05d0c4549d,ulc.xyz,resell,,,high,low,3,,,
 ad24181e-7572-4a63-854e-8723d69d4ae2,preeminent.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",03/08/2018 20:16,03/08/2027 23:59
 4dddab41-d2bb-4654-b9df-5421eb9943e8,fingerpaint.xyz,resell,,,high,low,11,,,
-21d98bfa-b25b-46be-95d9-94d618140042,directoral.xyz,available,2.79,17.29,high,high,10,namesilo,,
+21d98bfa-b25b-46be-95d9-94d618140042,directoral.xyz,available,1.79,17.29,high,high,10,namesilo,,
+96f82e5a-dc63-4fd6-bec8-503adeb7016b,collie.xyz,resell,,,high,low,6,Dynadot Inc,22/06/2021 00:39,22/06/2028 23:59
 088b6739-47e0-4f54-b052-52f07bb6feb9,grassless.xyz,available,5,20.99,high,low,9,unstoppable,,
 75533c58-dac6-4279-9af7-c8eeb9ef595b,relaxation.xyz,resell,,,high,low,10,Dynadot Inc,05/12/2020 08:41,05/12/2028 23:59
 acf47344-f6f5-4823-9fc2-4bee8b4d927c,ova.xyz,resell,,,high,low,3,Dynadot Inc,02/06/2019 16:43,02/06/2027 23:59
@@ -451,9 +499,12 @@ c9dd50ac-bfa4-409b-9d85-4b5af38bf085,underlay.xyz,resell,,,high,low,8,,,
 c3330bf6-db42-4d8f-858d-d17ea6fcf922,historylike.xyz,available,,,high,high,11,,,
 821e51c1-312a-4fe3-8d4a-cbb7d82ef818,coexhibit.xyz,available,1.5,14.45,high,low,9,dynadot,,
 de45d452-194d-419e-adc0-f8d66fc3d2cd,notation.xyz,resell,,,high,low,8,Squarespace Domains II LLC,23/08/2021 23:50,23/08/2030 23:59
+a0fe7bc8-f606-4219-b488-a769ae3140cf,kitchenwares.xyz,resell,,,high,low,12,"GMO Internet Group, Inc. d/b/a Onamae.com",10/10/2026 14:07,10/10/2027 23:59
 b7f8c3f0-9dd6-421e-8edd-af9d5f029eb0,headache.xyz,resell,,,high,low,8,"Spaceship, Inc.",21/04/2020 02:10,21/04/2028 23:59
 861c522e-79ef-473e-ada3-9b708f36b597,werewolves.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",02/06/2014 17:33,02/06/2027 23:59
 66dc267f-b76e-454f-9bc2-9f7068811025,vealburger.xyz,available,2.04,14.21,high,low,10,porkbun,,
+c0823056-9b7f-43b9-9208-4d283350e071,bunny.xyz,resell,,,high,medium,5,"GoDaddy.com, LLC",02/06/2014 16:53,02/06/2027 23:59
+578aeacf-00e1-4da3-9cc1-7e3030e4c9a0,cheep.xyz,resell,,,high,low,5,,,
 e3399230-1ea8-4386-9dde-8fc105f17426,convection.xyz,resell,,,high,low,10,,,
 aa0af9bc-bfd0-49e3-b5a3-0b5f2bac7bbc,empowre.xyz,available,2.79,17.29,high,low,7,namesilo,,
 2fbcd03f-472e-4cd9-a518-4d5f49104501,fruitarians.xyz,available,,,high,low,11,,,
@@ -466,6 +517,7 @@ a8ee358f-2044-4570-a710-c3a4a6f400b3,commingling.xyz,available,2.79,17.29,high,h
 e72edef4-582c-4dce-ba36-476ca6083d48,wowzers.xyz,resell,,,high,low,7,,,
 fc9663d4-c8bc-465a-87a7-39f40d68bae9,surpass.xyz,resell,,,high,low,7,TLD Registrar Solutions Ltd.,15/08/2014 15:06,15/08/2030 23:59
 1d5aec7b-6ed7-4242-8268-7a064e938874,divide.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",02/06/2014 17:03,02/06/2027 23:59
+498d83c9-9be8-46e4-b792-879ed294bbd7,misjoinder.xyz,available,1.79,17.29,high,low,10,namesilo,,
 fc57012a-9d4d-4ccc-bb86-c60935d1cc87,measuring.xyz,resell,,,high,low,9,IONOS SE,28/07/2014 12:56,28/07/2027 23:59
 9728712d-1c38-402e-b664-a829a371fba1,housing.xyz,available,,,high,low,7,,,
 3e9b64a9-573c-4efb-aab3-7102c23d96cf,bravehood.xyz,available,12.3,11.2,high,low,9,cloudflare,,
@@ -481,7 +533,9 @@ ed8a6a0f-8cae-49bb-a2aa-245663172028,doll.xyz,resell,,,high,low,4,"GoDaddy.com, 
 fce43e17-8dd8-4433-a5ae-dcc10a2da6e3,sparmaking.xyz,available,,,high,low,10,,,
 8cd495a5-440c-44b6-bb10-a5e258789398,astroloma.xyz,available,2,21.48,high,low,9,namecheap,,
 125912f5-f60d-4bee-9d4a-6a0bbd40fec0,tld.xyz,resell,,,high,low,3,,,
+9a7d7ce4-4119-46eb-b540-df5a1202b11f,tallyho.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",09/11/2026 13:05,09/11/2027 23:59
 8ae2d868-41b9-4699-8013-b2fc256f8a77,fortake.xyz,available,0.99,16.99,high,high,7,godaddy,,
+4dad335d-7a88-4e8c-afec-30b1ac36c00b,humbucking.xyz,available,1.29,14.21,high,low,10,porkbun,,
 ae272560-0379-49a0-9ab2-a3a6a53f0e31,exuberantly.xyz,available,2.06,13.97,high,low,11,spaceship,,
 d8db75db-cdc3-4723-9d0f-91453b9df6bf,ironworks.xyz,resell,,,high,low,9,,,
 9738a195-463a-41e5-91a1-6da3210abddb,smitten.xyz,resell,,,high,low,7,West263 International Limited,07/06/2020 13:10,07/06/2026 23:59
@@ -506,6 +560,7 @@ ba00253a-af47-4246-a4ba-d46d2405691c,ucav.xyz,resell,,,high,low,4,,,
 84841aa4-16b2-4b93-8cb7-53736d2b9a15,swanlike.xyz,available,,,high,high,9,,,
 dc677766-9ab2-49b9-b434-f7b8a9b572d1,invitations.xyz,resell,,,high,low,11,"GoDaddy.com, LLC",02/06/2014 17:21,02/06/2027 23:59
 16570bf9-1929-4d98-aa09-edadb09adafb,allelic.xyz,available,2.06,13.97,high,low,7,spaceship,,
+f29dabf8-86dd-42c8-b45a-b9c992824af8,awe.xyz,resell,,,high,low,3,"GoDaddy.com, LLC",05/06/2014 17:11,05/06/2027 23:59
 dc0c344b-3a8c-4261-b670-ae112bc03dbe,compositional.xyz,resell,,,high,low,13,,,
 c98eada2-a7a2-4256-b2da-3051a00b2908,rocksteady.xyz,resell,,,high,low,10,Dynadot Inc,28/07/2026 08:59,28/07/2027 23:59
 9bad571a-61de-4d18-8154-b840434a4e36,tossing.xyz,resell,,,high,low,7,,,
@@ -516,6 +571,7 @@ fc87a78e-6cb1-4966-86e6-bb4b4150245d,streetscape.xyz,resell,,,high,low,11,,,
 fbff9b01-4e81-4dcd-ad1d-0d1a91003753,sheva.xyz,resell,,,high,low,5,,,
 20bbd8b5-2a6f-483c-aff7-d85b4cd140fa,tuckahoe.xyz,available,12.3,11.2,high,low,8,cloudflare,,
 95d6b940-1249-4008-bf35-dfc5ce071ae4,protectorate.xyz,resell,,,high,low,12,,,
+a5af7431-e540-44c4-a745-12ad9764f7fb,concha.xyz,resell,,,high,low,6,,,
 36fd63b7-2ade-48b8-81fa-c580cd9393a5,accentuated.xyz,available,,,high,high,11,,,
 d21c96e2-b12d-4dcb-82d9-391a93fc7ff0,kpmg.xyz,resell,,,high,medium,4,,,
 d512b8f6-c680-42d6-aa0c-6eca2d675494,supposal.xyz,available,12.3,11.2,high,high,8,cloudflare,,
@@ -526,6 +582,7 @@ b297b6d9-654b-493e-981b-d76b9dd62f6e,whisky.xyz,resell,,,high,low,6,,,
 d89b5d5d-bdd9-4fb2-8e37-9ddeca26afe3,overlaid.xyz,available,5,,high,low,8,unstoppable,,
 fa1220b1-c8ae-415b-b21f-6f43c672930d,alfresco.xyz,resell,,,high,low,8,West263 International Limited,27/06/2018 17:42,27/06/2027 23:59
 b6719afc-f3cc-47ef-b492-947c607b1c50,alate.xyz,available,,,high,low,5,,,
+e79be9d5-1a72-4c4d-a01d-bb47e8f2b971,spell.xyz,resell,,,high,medium,5,Squarespace Domains II LLC,19/08/2020 23:19,19/08/2030 23:59
 06074e11-99e3-4a69-a763-c27a6ccffdda,poolwater.xyz,available,5,,high,high,9,unstoppable,,
 9aeacd4f-aba9-419e-8af3-94a3b54e45a2,linn.xyz,resell,,,high,low,4,,,
 79113aa3-e963-490d-96fd-a303adec0be0,remoter.xyz,resell,,,high,low,7,,,
@@ -534,6 +591,7 @@ c5ef1224-55a8-4607-b0df-a456e7a8ae00,fitt.xyz,resell,,,high,low,4,,,
 fd941ab1-8c1b-46be-b411-6c167b750131,babel.xyz,resell,,,high,low,5,"NameCheap, Inc.",08/06/2014 08:19,08/06/2027 23:59
 5aad5d1b-dc87-4a73-b279-257d953f0965,fricassee.xyz,available,2.06,13.97,high,low,9,spaceship,,
 e516553d-9cff-4f0f-84d7-abf58bfe4314,spelling.xyz,resell,,,high,low,8,,,
+665e0077-d4a9-4659-921d-79bf429a16ce,surtax.xyz,available,1.79,17.29,high,low,6,namesilo,,
 47315d32-349e-4a0a-92e9-d16a2f491edc,galvanized.xyz,resell,,,high,low,10,,,
 5aeacbfb-db91-4101-9c34-1fd82357692e,quiche.xyz,resell,,,high,low,6,,,
 0102ee40-5127-4d63-be6f-a9add6462524,potatoes.xyz,resell,,,high,low,8,,,
@@ -546,8 +604,10 @@ e58010bc-c295-4c59-be23-2833ce189791,anionic.xyz,available,5,20.99,high,low,7,un
 5559b71a-e2f7-45a3-baa8-fa98b3742c66,orcein.xyz,available,,,high,low,6,,,
 c94ad0e4-7b84-471d-80e4-b7a417b0aded,shampooing.xyz,available,2.04,14.21,high,low,10,porkbun,,
 52409afc-b4b8-47fd-a80b-720a89a11adf,jati.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",06/07/2022 12:57,06/07/2027 23:59
-f0a476d4-a3a9-44fc-913c-9d4e506a5a39,ureter.xyz,available,5,,high,high,6,unstoppable,,
+7cf5703f-d375-4e0b-9520-6ee0406ab5ca,worktables.xyz,resell,,,high,high,10,Dynadot Inc,29/06/2026 00:48,29/06/2027 23:59
+f0a476d4-a3a9-44fc-913c-9d4e506a5a39,ureter.xyz,available,1.79,17.29,high,low,6,namesilo,,
 0d64ac1e-8321-4fca-a45a-0bb7f75a6e58,globalize.xyz,resell,,,high,low,9,,,
+029c588e-eee6-41d3-ac94-c5a3f5e749e9,decay.xyz,resell,,,high,low,5,West263 International Limited,23/05/2020 20:59,23/05/2028 23:59
 200149f0-6200-4d96-87ca-1ae5f1dace0a,smallmouth.xyz,available,2.79,17.29,high,low,10,namesilo,,
 3b8775b7-5a5c-4004-9360-2a430aa0fb52,compartmentalise.xyz,available,,,high,high,16,,,
 8ccd4dde-53fb-4656-98a3-cb170bb45211,pei.xyz,resell,,,high,low,3,,,
@@ -563,18 +623,23 @@ e0fdeb12-6d14-4098-aa3f-7795a230158d,convolve.xyz,resell,,,high,low,8,Dynadot In
 dfef3045-6093-4a4b-a879-c9157741d45c,punchlines.xyz,available,,,high,low,11,,,
 71bc6ee6-579f-44b1-b034-5f9c331972c7,spherocylindrical.xyz,available,,,high,high,17,,,
 eccdb9f1-ee7f-40d8-bad9-da5c4b07cb24,futsal.xyz,resell,,,high,low,6,,,
+41c6d7f9-3804-41ff-8b38-3f74f9d0127f,automatic.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",02/06/2014 16:47,02/06/2027 23:59
 46742a15-d7b3-4a50-b2dd-8a58f0853595,chalked.xyz,available,,,high,low,7,,,
 c942b186-9bd0-4487-a480-497e975a1ea3,mastership.xyz,resell,,,high,low,10,,,
 b58d1af9-1e53-48d0-9445-07ce0c695392,snowshoed.xyz,available,,,medium,low,9,,,
+746f06c3-b2f7-4ecc-b5d5-940310514b30,couturist.xyz,available,2.06,13.97,high,low,9,spaceship,,
 24620233-0081-4ac2-9130-32b53a8d64ef,quadruple.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",18/04/2025 03:55,18/04/2027 23:59
 d3343945-6034-42da-9464-b85ef50d0ba9,deutzia.xyz,available,2.79,17.29,high,high,7,namesilo,,
 15204c6b-50ad-4a7f-b250-d2d1ca7cd3b1,opec.xyz,available,,,high,low,4,,,
 55939dd3-cd49-4177-8019-8c20e0c251b1,grille.xyz,resell,,,high,low,6,,,
+3ee3bd8f-68af-4466-b3e3-eb289e03fe0f,startup.xyz,resell,,,high,high,7,GoDaddy Online Services Cayman Islands Ltd.,02/06/2014 16:10,02/06/2027 23:59
 601afdaa-7ebb-42a1-b92b-cb2cc7313c14,modicum.xyz,resell,,,high,low,7,,,
+5ed2b4b5-ea99-44f1-b2fa-31315fd71d1f,framboise.xyz,resell,,,high,low,9,,,
 61e49d8a-93c7-4dd7-a50f-66b90e6c3877,heaves.xyz,available,5,,high,high,6,unstoppable,,
 9caeb729-353a-4f0c-b0e1-04648bc35f9b,salaam.xyz,resell,,,high,low,6,,,
 8222aaa7-595e-4d3e-9f2d-60e11e47a341,formal.xyz,resell,,,high,low,6,"Spaceship, Inc.",10/11/2018 03:08,10/11/2027 23:59
 8c8d4617-84dc-4d8b-82cd-823515cb524f,squashy.xyz,available,5,20.99,high,low,7,unstoppable,,
+f9131b78-b998-4a04-9208-7deffc564b72,experience.xyz,resell,,,high,medium,10,"GoDaddy.com, LLC",02/06/2014 17:06,02/06/2031 23:59
 286743e9-83a9-4c77-8094-53574f51ff4f,gnomograph.xyz,available,1.29,14.21,high,low,10,porkbun,,
 acc492c9-d8a3-44a1-9818-d0be1a218578,antheral.xyz,available,12.3,11.2,high,low,8,cloudflare,,
 acf06e58-c49d-48b1-a0a5-6da9bbee356c,eformat.xyz,available,,,high,low,8,,,
@@ -589,6 +654,8 @@ a8dfbebb-e79a-4f92-90c8-0a0164ece265,withstand.xyz,resell,,,high,low,9,,,
 bcc46d45-8883-4ce1-bd8f-4b010d19611e,flossiness.xyz,available,,,high,low,10,,,
 f2a6369e-e818-4b7e-b106-c7baaa26c15c,animacy.xyz,available,2.06,13.97,high,low,7,spaceship,,
 f657ce8f-2ee4-4ef1-b3d0-29a20c60479b,acidotoxicity.xyz,available,,,high,high,13,,,
+40ab1bb3-d540-49f1-ba37-6c2404bada71,past.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",02/06/2014 17:36,02/06/2027 23:59
+bdd34e73-c0b3-40e0-a672-4abeff33f89f,champagne.xyz,resell,,,high,low,9,Dynadot Inc,17/08/2016 11:39,17/08/2029 23:59
 f2c6c07d-7e0e-4a96-91fb-722e74971ccc,stereoscopy.xyz,available,5,,high,low,11,unstoppable,,
 acb50ae9-38b2-4890-b536-c24ac8d9f043,trunkmaking.xyz,available,,,high,low,11,,,
 5e0acbeb-f8d0-4078-b4e8-8a7039ccf4bd,immensurable.xyz,available,,,high,high,12,,,
@@ -603,16 +670,19 @@ d67a8698-d7be-4e97-a658-cd35a1a1d2f6,vaunt.xyz,resell,,,high,low,5,Unstoppable D
 aba51130-05df-48f1-a162-3d6c2f308a11,paddles.xyz,available,,,high,low,7,,,
 d94eb14e-202b-48de-a17c-2a8de30d4487,loanblend.xyz,available,2.06,13.97,high,low,9,spaceship,,
 0d268682-7d23-4942-ab14-f6529d97b70a,proportionally.xyz,available,,,high,high,14,,,
-3586e286-1f5d-4b02-ba42-d178975c9776,saltando.xyz,available,2.79,17.29,high,high,8,namesilo,,
+3586e286-1f5d-4b02-ba42-d178975c9776,saltando.xyz,available,2.06,13.97,high,high,8,spaceship,,
 0a63f253-7dd2-4d28-94d4-a0043825ab92,embracing.xyz,resell,1723.85,20.99,high,low,9,"GoDaddy.com, LLC",13/07/2024 12:38,13/07/2027 23:59
 0ca85884-3eb5-4dfb-ab20-37020cf82a77,celebrity.xyz,resell,,,high,low,9,"Go Australia Domains, LLC",02/06/2014 16:01,02/06/2027 23:59
 0f0b1e1b-2bc5-48f2-9ae3-687be7d73cc7,gravlax.xyz,available,,,high,low,7,,,
 1f68a2c9-ac33-4a95-a833-f964e585852b,anchorman.xyz,available,,,high,low,9,,,
 f27eda72-f37e-4afe-85d6-538cd83f9181,euroskeptical.xyz,available,,,high,high,14,,,
+99624142-bcb0-40b4-b7a9-42352b261ace,ordinary.xyz,resell,,,high,low,8,TLD Registrar Solutions Ltd.,26/08/2014 14:22,26/08/2030 23:59
 1418fdad-e8f0-45ef-a584-26d0f24372b6,rfe.xyz,resell,,,high,low,3,,,
 0f030899-44b0-4ebe-8691-256f4c9d1175,dispersal.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",24/02/2023 12:56,24/02/2027 23:59
 bb7e8944-be0e-4f98-9293-bf0fc18f4869,culinarian.xyz,available,2.79,17.29,high,low,10,namesilo,,
 4c97290b-e67b-40ba-a747-3eb689848d80,cardinality.xyz,resell,,,high,low,11,,,
+f4b75396-4267-4d3c-a274-8b59a24a53a7,valuable.xyz,resell,,,high,low,8,West263 International Limited,13/03/2020 19:52,13/03/2027 23:59
+ea01d994-6bbc-4c8b-875e-818b1cda541a,pariah.xyz,resell,,,high,low,6,Dynadot Inc,30/10/2025 18:16,30/10/2027 23:59
 2e4476d1-eb0a-4bc3-9132-2e4e2f2e4cd8,hcn.xyz,resell,,,high,low,3,,,
 f3eb7f1b-eeaf-4114-8bc8-4aa8cf1aa4c6,carbonated.xyz,resell,,,high,low,10,Dynadot Inc,04/05/2026 09:07,04/05/2027 23:59
 2ceb49cb-05b6-4bc6-824b-62487a91e96c,irresistably.xyz,available,2.06,13.97,high,high,12,spaceship,,
@@ -629,12 +699,14 @@ ac2e1332-3c87-4d33-8636-1ec02181ecf9,patterer.xyz,available,2.79,17.29,high,low,
 2f3bef7a-6347-40b9-b39f-16f5ee4fb193,xerography.xyz,available,1.5,21.48,high,low,10,namecheap,,
 27cc3bdc-2ec1-4202-87a8-0dd29f292d5f,aie.xyz,resell,,,high,low,3,,,
 202662df-04ef-4c96-b53b-afdccc7392e0,unapologetic.xyz,resell,,,high,low,12,,,
+f08eed16-4d27-403e-b44f-fa82cac3af6a,simp.xyz,resell,,,high,medium,4,,,
 334a6ceb-5ad9-47a6-87f4-8301d75a9dc6,ferrocene.xyz,available,12.3,11.2,high,low,9,cloudflare,,
 2e15884d-3b5b-4013-af47-04ff760b5d3d,powerbrokers.xyz,available,,,high,medium,13,,,
 15890581-1309-439c-a7ef-09e00d02c70a,kibbeh.xyz,available,2.04,14.21,high,low,6,porkbun,,
 f15f1e6d-85a0-46c4-95f5-dc1f80085146,penmaking.xyz,available,,,high,low,9,,,
 8b65b327-d815-4114-80ad-a555e63bcf43,uplift.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",05/11/2015 15:25,05/11/2027 23:59
 feeacfb5-6864-4384-8905-bb885caa9968,warbled.xyz,available,,,high,low,7,,,
+4cf12dd7-d23d-4246-a182-e22b12da140b,commonly.xyz,resell,,,high,low,8,West263 International Limited,17/06/2021 09:15,17/06/2028 23:59
 feec2570-fca1-46d1-91f7-59c6048e7069,coverture.xyz,available,1.79,17.29,high,high,9,namesilo,,
 d4ebc9af-20c7-4d93-84cd-cc1b62f1b3e6,duplicating.xyz,available,2.06,13.97,high,low,11,spaceship,,
 265a0a68-9f51-44ae-b99a-83693d3c9268,swat.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",13/06/2020 01:34,13/06/2027 23:59
@@ -643,14 +715,18 @@ f7a4f040-45b6-4186-be32-4f5f706113de,contrite.xyz,available,12.3,11.2,high,low,8
 a77c17cb-2117-4846-ab88-f8e2844a7aee,trivalent.xyz,resell,,,high,low,9,Porkbun LLC,20/10/2025 11:29,20/10/2027 23:59
 7d372cd4-edbd-4567-a6ee-56dba617f81c,believing.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",13/08/2022 01:22,13/08/2027 23:59
 6c6a0568-fec5-4b7f-bd28-aab2a68fcd0a,traveled.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",22/10/2022 02:30,22/10/2027 23:59
+89042a3c-c39f-4efc-ba82-491544c56853,elapidae.xyz,available,1.79,17.29,high,low,8,namesilo,,
 a57d77a0-8359-42fb-8cf4-1ccdd63add56,medevac.xyz,available,,,high,low,7,,,
+23c56ad1-7031-4c6e-a1d1-51fd6aab3613,flexible.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",02/06/2014 17:09,02/06/2027 23:59
 9530ea92-40cc-41bb-9199-b1dc2d659d9d,anthropologic.xyz,available,1.79,17.29,high,high,13,namesilo,,
 44fc7d1a-b929-46aa-868a-7b9e9320ef50,chui.xyz,resell,,,high,low,4,,,
 bde95404-a41e-4811-96a0-6a651d2161ae,ungentle.xyz,available,2,21.48,high,low,8,namecheap,,
 b894851a-8107-4a16-87a2-a10b9cd9b117,pitas.xyz,available,,,high,medium,5,,,
 eddbce46-f400-4c5f-8018-64844d6b8b0d,isdn.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",25/10/2022 09:55,25/10/2027 23:59
+efdbfb59-32df-4d42-935d-2d87ab75869d,liquidize.xyz,resell,,,high,low,9,,,
 9176af6b-1a41-4626-8618-69882a24c9dc,durables.xyz,available,,,high,low,8,,,
 fa4e4f65-5983-4ad7-8b69-6327ad2820d7,garish.xyz,resell,,,high,low,6,"GMO Internet Group, Inc. d/b/a Onamae.com",06/08/2026 09:37,06/08/2027 23:59
+8d07f73c-69b9-40a2-bdf0-4a10b4b7d68f,handwrite.xyz,resell,,,high,low,9,,,
 a3362e50-7fa8-4bf5-b13b-ef40def31ffb,skullcap.xyz,available,2.06,13.97,high,low,8,spaceship,,
 00250bbb-7bae-4c79-9d84-a663fa59e09d,barbasco.xyz,available,1.5,14.45,high,low,8,dynadot,,
 9b93a1c0-6934-45b5-9e2c-ad77b5ba04fa,suspense.xyz,resell,,,high,low,8,"Sav.com, LLC",11/08/2020 20:47,11/08/2027 23:59
@@ -667,6 +743,7 @@ a2f571c8-9dd8-4edc-a62c-b3c532acca71,skeleton.xyz,resell,,,high,low,8,"GoDaddy.c
 f98109af-f7ae-4093-b204-b6c602884929,expansive.xyz,resell,,,high,low,9,West263 International Limited,21/02/2021 10:43,21/02/2028 23:59
 677385c1-cd4e-4acb-ae9f-95f7fb561392,retasting.xyz,available,1.79,17.29,high,low,9,namesilo,,
 b6c69f87-4ef4-4ecf-b82e-a1ce718c9341,tsb.xyz,resell,,,high,low,3,,,
+6e235739-8cc4-4aeb-b4cd-08b3fd389f99,siring.xyz,resell,,,high,high,6,"GMO Internet Group, Inc. d/b/a Onamae.com",02/10/2026 02:20,02/10/2027 23:59
 70e5b72d-6963-4f82-8c94-71f88fad0078,lump.xyz,resell,,,high,low,4,,,
 e4ceecac-946b-4c55-80e6-cfe3d2fbe9d8,repressing.xyz,available,2.04,14.21,high,low,10,porkbun,,
 d42c908a-21b2-4122-8667-7f8d44756003,pasteurise.xyz,available,12.3,11.2,high,high,10,cloudflare,,
@@ -677,6 +754,7 @@ a39fbe2f-aa4f-4dea-a2f6-48e98b83a5c0,rtc.xyz,premium,242,242,high,low,3,namesilo
 5cc0fbd9-2bbd-471e-b8d8-a59bf8615c2a,grateful.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",14/07/2014 18:56,14/07/2027 23:59
 b919af63-3006-4bd0-b47f-c94120e2a4db,vatical.xyz,available,2.79,17.29,medium,low,7,namesilo,,
 162ed90f-f44b-4f2c-8ce8-a14c29fa4b04,resealable.xyz,available,1.99,14.45,high,high,10,dynadot,,
+19891ac0-ee6e-49f8-9a33-f2291297e71d,comfy.xyz,resell,,,high,medium,5,Dynadot Inc,10/11/2018 03:22,10/11/2029 23:59
 74dd111c-09b4-47e8-99db-b9cb5e371d8f,laconism.xyz,available,1.79,17.29,high,high,8,namesilo,,
 ec27807b-df91-48ae-837a-79eee91cfbbc,calligraph.xyz,resell,,,high,low,10,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),25/09/2026 05:47,25/09/2027 23:59
 e111941d-2423-45df-8cd9-bd78ad14f2af,tubs.xyz,resell,,,high,low,4,,,
@@ -693,7 +771,9 @@ c0c90ce4-011d-4df9-8b88-3f841102d44e,invests.xyz,resell,,,high,low,7,,,
 c186d3be-3823-45eb-a9cb-53a7da00b137,altho.xyz,resell,,,high,medium,5,Dynadot Inc,04/05/2026 14:45,04/05/2027 23:59
 e01179d4-a171-4d8b-a2a1-02647e198606,circularize.xyz,available,2.06,13.97,high,low,11,spaceship,,
 21306bb9-e787-4688-815e-4a929b23d9e6,rulers.xyz,resell,,,high,low,6,,,
+1b086507-58c4-4fcc-8dff-1616f748ca75,kaddish.xyz,available,2.06,13.97,high,low,7,spaceship,,
 9239b7e0-91a1-4972-8a84-bee5af9c9565,attitude.xyz,resell,,,high,low,8,"Spaceship, Inc.",07/11/2018 00:11,07/11/2027 23:59
+824072cd-ca66-4973-b80a-13b590a59f21,sesbania.xyz,available,1.5,14.45,high,low,8,dynadot,,
 9f2cccf0-4870-4a62-97c1-20e2eb26d242,venerator.xyz,available,2.06,13.97,high,low,9,spaceship,,
 9fc934cd-f4b3-4dd0-ae02-d487088fa3fa,resumes.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 16:55,02/06/2027 23:59
 0346da39-da2e-4eca-8a2d-cdfae6f6ec26,pap.xyz,resell,,,high,low,3,"GoDaddy.com, LLC",29/07/2023 15:42,29/07/2027 23:59
@@ -711,11 +791,13 @@ e12a8b98-d307-4175-b495-68d53e0f7b81,chiropractor.xyz,resell,,,high,low,12,"GoDa
 ef478bc9-dfb1-4850-a0a9-726ff78ae1bf,enticing.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",27/08/2026 00:42,27/08/2027 23:59
 9c7736dd-988b-4bab-995b-739b56d61105,draftsmanship.xyz,available,2.06,13.97,high,high,13,spaceship,,
 b6d98477-77fa-4ccc-abf7-dcce60f3ce83,chupatty.xyz,available,0.99,16.99,high,high,8,godaddy,,
+d717af7d-f28a-4886-b347-6ab24fe95cbb,courageous.xyz,resell,,,high,low,10,West263 International Limited,07/03/2019 18:40,07/03/2028 23:59
 420a8b0a-6d2a-4fc3-b130-e7cc01171a7a,wastebaskets.xyz,available,,,high,low,12,,,
 30d23891-e63c-4154-bb48-17a4c1c0d71c,backlighting.xyz,available,,,high,high,13,,,
 f0c05903-1892-48b3-beee-a2193f639c2e,blender.xyz,resell,,,high,low,7,"eNom, LLC",02/06/2014 16:13,02/06/2027 23:59
 ae96256b-6af5-4748-9003-0b0da450ed58,sculptures.xyz,resell,,,high,low,10,TLD Registrar Solutions Ltd.,16/08/2014 08:51,16/08/2030 23:59
 49ecfdcf-9d61-44d9-8180-7cd4d4f279da,gooseberrylike.xyz,available,,,high,high,14,,,
+388603ab-f6a3-40ea-9158-7662e0829096,heroic.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",10/01/2022 01:26,10/01/2032 23:59
 06ecd84d-2499-4b3c-80d3-f68424102358,unquiet.xyz,available,2,21.48,high,low,7,namecheap,,
 d3de55d9-157f-4035-871f-ca4cdb37e93a,pyrotechnics.xyz,resell,,,high,low,12,,,
 1d3a848e-3dc6-4a48-990c-3fb3cbe59763,tributaries.xyz,resell,,,high,low,11,,,
@@ -726,9 +808,11 @@ d40e32d7-f68a-4550-b44b-9c15c992a82b,successors.xyz,resell,1.99,,high,low,10,Dyn
 20724844-8de3-458e-9548-4763544ec786,dance.xyz,available,,,high,low,5,,,
 2388a515-ca48-4d94-b3c7-ce5cfc316b4b,wind.xyz,resell,,,high,low,4,Unstoppable Domains Inc.,21/08/2020 08:22,21/08/2031 23:59
 ec41a22e-5431-460f-8aa3-e27fdf77a963,perilymph.xyz,available,0.99,16.99,high,low,9,godaddy,,
+0a36a9b4-d7d1-421b-9354-bf3bcd6e98c5,bad.xyz,resell,,,high,low,3,Dynadot Inc,13/03/2023 05:00,13/03/2027 23:59
 aa5ee693-daf5-40ab-b8c9-1e8fc6f37fa8,humanmade.xyz,resell,,,high,medium,10,Dynadot Inc,03/05/2026 01:19,03/05/2027 23:59
 c28522a3-3b06-4d47-afa8-ecf2aa874a45,cravings.xyz,resell,,,high,low,8,,,
 985f39c5-5cad-4641-b3ca-2d178a923c6c,alteration.xyz,resell,,,high,low,10,1API GmbH,06/06/2014 05:18,06/06/2027 23:59
+9a25373f-3c76-4eae-aee9-25380b50ec66,logwood.xyz,resell,,,high,low,7,"GMO Internet Group, Inc. d/b/a Onamae.com",05/10/2026 00:49,05/10/2027 23:59
 0e557849-7c15-4748-a52e-d1ee374f97cd,flatten.xyz,resell,,,high,low,7,,,
 88dd35db-6f3b-429a-864f-0e8b7dd130d9,impressionist.xyz,resell,,,high,low,13,,,
 6c20ad9d-d32f-485c-9065-04d49c39b365,sting.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",02/06/2014 16:33,02/06/2027 23:59
@@ -739,10 +823,12 @@ eb823149-7252-481b-819b-7302433b9b7c,parathlete.xyz,available,2.79,17.29,high,lo
 663da3d0-4b28-4b38-9ddc-3fa7ce0a60c4,kalam.xyz,resell,,,high,low,5,,,
 fbe5cc23-d9c6-48df-b4d8-3faa29e1745c,inviolability.xyz,available,,,high,low,13,,,
 35bd167f-fb45-42a3-a3fc-6b5efce0c6d1,discrete.xyz,resell,,,high,low,8,,,
+c78d6724-863f-4f48-a895-3939e872582b,raveling.xyz,available,1.5,14.45,high,low,8,dynadot,,
 e850dfbc-670f-4bc9-a577-0d422bcf8a8a,crownless.xyz,resell,,,high,low,9,Unstoppable Domains Inc.,05/06/2026 15:04,05/06/2027 23:59
 c421daa8-f856-4249-aa62-9018512cbe52,anny.xyz,resell,,,high,low,4,,,
 570aaacb-85e8-4d4b-a303-2f4318ac2840,tenday.xyz,available,5,,high,low,6,unstoppable,,
 1519b9a1-8904-45e7-915f-e02d75543a8c,professors.xyz,resell,,,high,low,10,TLD Registrar Solutions Ltd.,03/08/2014 07:22,03/08/2030 23:59
+9194f275-c4ff-4a3f-a45b-15364e0146f0,ciao.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",02/07/2019 19:13,02/07/2027 23:59
 4bf20789-9198-41cf-a480-48c605b752f0,prehistory.xyz,available,2.06,13.97,high,low,10,spaceship,,
 037a9a0a-9803-4250-bb20-4a4f7d53930c,hurried.xyz,resell,,,high,low,7,"GMO Internet Group, Inc. d/b/a Onamae.com",17/06/2026 10:26,17/06/2027 23:59
 d6e64bb5-fdb1-4331-9947-82da4540c24a,procreate.xyz,resell,,,high,low,9,,,
@@ -780,13 +866,18 @@ ca997ca8-6889-4960-9f07-a064d539c0df,gerrie.xyz,available,2.79,17.29,high,low,6,
 4683cc49-d8c9-4937-85b1-2d1390c34f32,substitute.xyz,resell,,,high,low,10,Dynadot Inc,26/05/2019 18:56,26/05/2028 23:59
 4bf37074-4804-4631-a900-08e009abefc2,concatenations.xyz,available,,,medium,low,14,,,
 b55177c1-b95f-41fe-8cf1-95b5444610ac,pou.xyz,resell,,,high,low,3,,,
+110f6915-b280-4d52-add5-fcac6fad5843,anything.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",26/02/2018 19:41,26/02/2027 23:59
 03723dae-b5a9-4e48-8449-45a00e09090a,botaniser.xyz,available,1.5,21.48,high,low,9,namecheap,,
 41170016-c72b-45b7-a1f3-2f7290f00777,eyed.xyz,resell,,,high,low,4,West263 International Limited,31/08/2020 02:55,31/08/2028 23:59
 19810868-5d72-45ad-94de-4573bac8a349,ashrama.xyz,available,2.06,13.97,high,low,7,spaceship,,
 2a665631-da42-46c8-a27b-3dea5552a2b4,groundsman.xyz,available,2.79,17.29,high,low,10,namesilo,,
+280fd5cc-8445-4be4-96f4-3a23330a415c,reacquaint.xyz,available,13.5,13.5,high,low,10,cloudflare,,
 1548c592-826d-4026-96e1-8fddbe044c59,idoliser.xyz,available,2.06,13.97,high,high,8,spaceship,,
 2f93a9e7-6836-4f73-b479-caa11cb61f57,shelflike.xyz,available,2,21.48,high,low,9,namecheap,,
+fae3bc54-fc97-4793-803f-fcb3a50d13f7,bags.xyz,resell,,,high,low,4,"Sav.com, LLC",13/09/2021 18:44,13/09/2028 23:59
 4e167d90-6608-4707-8167-bcfde5faa859,thousands.xyz,resell,,,high,low,9,"Sav.com, LLC",07/03/2022 20:47,07/03/2027 23:59
+b0146ef8-a375-48a9-b26a-c2788b0b891d,campus.xyz,resell,,,high,low,6,Dynadot Inc,19/08/2021 08:19,19/08/2030 23:59
+f20aabcb-9a52-49b1-ada9-8e30333501c2,damn.xyz,resell,,,high,medium,4,"GoDaddy.com, LLC",05/06/2014 07:56,05/06/2028 23:59
 649dc893-b493-4278-b289-5fbf006d2586,specie.xyz,resell,,,high,low,6,,,
 40d5248c-3e0b-482a-80a9-7b83e361ea28,composes.xyz,resell,,,high,medium,8,"Sav.com, LLC",26/07/2021 17:18,26/07/2027 23:59
 aa144b01-3a0a-404f-b7da-9d1a2ecefc5c,bitrate.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",07/07/2023 03:35,07/07/2027 23:59
@@ -807,7 +898,6 @@ fd75892e-dd9a-45ff-949e-7eb90c673ba5,shower.xyz,resell,,,high,low,6,"Spaceship, 
 f06bb378-d302-4eae-9c4d-9723b8a3002e,msb.xyz,resell,,,high,low,3,,,
 293c9660-b8b8-4c7f-aca7-d9d1832883fb,coroner.xyz,available,,,high,low,7,,,
 924e80a3-c6ed-4c8c-b42b-2aca8d233291,cage.xyz,resell,,,high,low,4,"Sav.com, LLC",03/06/2014 07:32,03/06/2027 23:59
-2262bc99-e746-4a82-a00e-448b2e212dbf,concentrator.xyz,available,,,high,low,12,,,
 c7fa08d4-3b2f-4c02-b5de-c4d64552b189,extended.xyz,resell,,,high,low,8,"Spaceship, Inc.",21/03/2020 20:03,21/03/2028 23:59
 97cba8c0-03b0-4d57-8665-04a970b2a340,conductive.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",19/10/2024 02:56,19/10/2027 23:59
 19abfa4f-8857-49b6-8429-762b6f384be5,inge.xyz,resell,,,high,low,4,,,
@@ -820,6 +910,8 @@ cfb4eb8f-ef92-4b56-b74c-dcf8d3117520,besotted.xyz,available,12.3,11.2,high,low,8
 ed5f5236-f388-44cb-839b-b8a1d0d9bdad,leopardess.xyz,available,2.06,13.97,high,low,10,spaceship,,
 36647652-346a-49bd-a13b-e8bfe4a9fb45,aves.xyz,resell,,,high,low,4,West263 International Limited,09/07/2020 07:50,09/07/2028 23:59
 3a1220c0-1849-4b2b-8ff6-6c9a5aa6b211,carinate.xyz,available,5,17.29,high,low,8,unstoppable,,
+e6cb347f-6287-40ef-8464-91d03b936e5f,historical.xyz,resell,,,high,low,10,West263 International Limited,05/11/2017 23:24,05/11/2028 23:59
+4483708c-b772-46bd-89ac-60bd82d399c9,beamish.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",04/11/2026 23:40,04/11/2027 23:59
 8f82804b-61fa-45c6-bf41-dda5e31b9fe6,acrobatics.xyz,resell,,,high,low,10,BF Internet Limited,10/09/2021 01:33,10/09/2027 23:59
 25a8bc52-eccf-4007-a7b1-23556318347c,bulbiferous.xyz,available,,,high,high,11,,,
 d861d3e3-8433-4aa4-943c-193d44da64b2,metatag.xyz,available,,,high,medium,7,,,
@@ -845,12 +937,14 @@ f9e697b9-7a77-4817-a56c-1f05cada16d1,hydro.xyz,resell,,,high,low,5,,,
 39b83bcb-83d1-4e63-ab38-927500e35672,orthodontics.xyz,resell,,,high,low,12,TLD Registrar Solutions Ltd.,31/07/2014 06:44,31/07/2030 23:59
 8d046a94-551c-4e7b-9d61-7ee292b830dd,tersely.xyz,available,2.79,17.29,high,low,7,namesilo,,
 93b7cf1d-43b2-4fb5-b845-9149572c9d7f,vicariousness.xyz,available,,,high,low,13,,,
+ae3d3a9a-80c4-4d35-b626-b98b34430171,grampus.xyz,resell,,,high,low,7,,,
 76158446-c9bb-4c80-acf4-d7db400ed625,halfwits.xyz,available,,,high,low,9,,,
 a700010c-1ee7-4ef4-bf11-307824e1a60c,civilise.xyz,resell,,,high,low,8,"GMO Internet Group, Inc. d/b/a Onamae.com",03/09/2026 06:39,03/09/2027 23:59
 95fcbdbb-a6dc-4047-bc25-bdba772c28ab,selflimited.xyz,available,,,high,low,12,,,
 ee371900-2ed5-4910-bd35-b6a08228c6c1,telefax.xyz,resell,,,high,low,7,Dynadot Inc,02/11/2025 10:30,02/11/2027 23:59
 84e7ddaf-c983-4f9e-a639-808c5b35c806,diagonalization.xyz,available,,,high,medium,15,,,
 4344e81d-78e6-46fc-8588-ee5f4d66c513,duvet.xyz,resell,,,high,low,5,Dynadot Inc,04/04/2021 08:36,04/04/2028 23:59
+0ccecb17-2e0b-4a29-9ef8-ec61014408b9,shovelhead.xyz,resell,,,high,high,10,"GMO Internet Group, Inc. d/b/a Onamae.com",16/08/2026 11:13,16/08/2027 23:59
 ec511ca0-519e-4b34-a4e8-f371d348a1a4,actinium.xyz,resell,,,high,low,8,Dynadot Inc,10/04/2026 06:38,10/04/2027 23:59
 072aa1d6-0c0e-4d77-81ff-ac449cf207c8,multiplication.xyz,resell,,,high,low,14,West263 International Limited,09/05/2021 10:20,09/05/2028 23:59
 6f9458bf-d094-4b90-abd4-b5113ce79c9e,trimly.xyz,resell,,,high,low,6,Dynadot Inc,30/04/2026 06:11,30/04/2027 23:59
@@ -861,6 +955,7 @@ f49ce2fb-400c-48fd-bd85-f563c9802e68,herd.xyz,resell,,,high,low,4,"GoDaddy.com, 
 42bb596f-1f6b-488d-bf12-5b446b7cc7b0,massing.xyz,resell,,,high,low,7,,,
 630d0827-5c80-4c7a-8e8d-917f20fed845,incubate.xyz,resell,,,high,low,8,,,
 8ad11b56-f7f1-40e5-a1fa-fa0303b0cd06,hour.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",02/06/2014 17:20,02/06/2027 23:59
+66340ebb-37a3-4797-9608-e0814a2f8d58,galena.xyz,resell,,,high,high,6,Dynadot Inc,30/10/2019 18:48,30/10/2028 23:59
 55dd4559-87a3-4e45-9296-6804615028c6,contestable.xyz,available,2,21.48,high,low,11,namecheap,,
 81719e68-4442-40c0-89eb-f254a70a926b,implike.xyz,available,2.79,17.29,high,low,7,namesilo,,
 959b46c0-3e57-46fc-9fae-20c5e7753a9e,ballotades.xyz,available,,,medium,low,10,,,
@@ -874,22 +969,26 @@ b439c4d0-981e-4cb0-83d6-5647657c2070,petting.xyz,resell,,,high,low,7,Dynadot Inc
 b1267bbf-8bee-44af-a16f-c0def14c7917,louie.xyz,resell,,,high,low,5,,,
 f67ec0b5-abcf-4287-9ad2-fa6f5bd3b823,trapse.xyz,available,1.79,17.29,high,low,6,namesilo,,
 792bd96a-9ac3-4833-822f-ac90eaa2e4ec,onset.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",04/06/2014 02:01,04/06/2027 23:59
+78f6013e-12cb-420b-8c91-70120ced9846,moderns.xyz,resell,,,high,medium,7,Dynadot Inc,04/05/2026 11:46,04/05/2027 23:59
 cc27ca9b-277a-42e7-bd5f-b96f15e67839,shamrock.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",02/06/2014 16:34,02/06/2027 23:59
 00d76f5f-5cf4-42bc-8cc0-8cabaa1805c9,stepladders.xyz,available,,,high,low,11,,,
-50b32be3-ca36-4f16-88bd-8bc0cdfa4ef2,starches.xyz,available,2.06,13.97,high,high,8,spaceship,,
+50b32be3-ca36-4f16-88bd-8bc0cdfa4ef2,starches.xyz,available,5,13.97,high,high,8,unstoppable,,
 54ff11f1-078a-448f-b246-b7cfb76a5c2a,raaf.xyz,resell,,,high,low,4,"GoDaddy.com, LLC",25/09/2026 00:05,25/09/2027 23:59
 050316d4-76dc-40b5-8211-2198722d74b2,reciprocate.xyz,resell,,,high,low,11,Unstoppable Domains Inc.,30/05/2026 22:14,30/05/2027 23:59
 480cfed8-180d-4243-a214-8a950d3f7ffa,hydrogen.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",02/06/2014 17:20,02/06/2027 23:59
+a11b7d41-3544-450a-9168-2544af006c88,naming.xyz,resell,,,high,low,6,Porkbun LLC,02/06/2014 22:36,02/06/2027 23:59
 0d7f1aea-85f3-4e20-9ead-346061602c93,rejoin.xyz,resell,,,high,low,6,West263 International Limited,27/02/2025 17:55,27/02/2027 23:59
 b3da8ca6-9177-49e5-9dbf-94a16b744674,reappreciate.xyz,available,5,,high,low,12,unstoppable,,
 c67f62c5-e418-42cd-81ad-4ee4d0b6d2d1,sceptically.xyz,available,,,high,high,11,,,
 8eab7443-04d8-4dae-b282-dfca70d647fe,csma.xyz,resell,,,high,low,4,,,
 16369a0d-5e14-40d3-8129-6b61d6ef3088,basil.xyz,resell,,,high,low,5,Dynadot Inc,21/03/2019 00:46,21/03/2029 23:59
 007fce68-08ba-46d2-b1b5-d772b0f0ee77,supercar.xyz,resell,,,high,low,8,,,
+5fbc40a7-6216-4a67-88f7-b6a66ec6dcab,eventful.xyz,resell,,,high,low,8,Dynadot Inc,19/12/2020 08:45,19/12/2028 23:59
 36fcf704-463d-480d-91ae-c2363d22949d,snowwoman.xyz,available,2.06,13.97,high,low,9,spaceship,,
 848744e0-a1db-4612-b575-59eb78c3606e,csiro.xyz,available,1.99,14.45,high,low,5,dynadot,,
 344f56e4-75c5-43a7-828d-0f356fe005d2,irreverent.xyz,resell,,,high,low,10,"Sav.com, LLC",09/09/2020 16:49,09/09/2027 23:59
-26d9bbad-692d-4378-9c6a-71a0d467cc3a,vaporizing.xyz,available,12.3,11.2,high,high,10,cloudflare,,
+26d9bbad-692d-4378-9c6a-71a0d467cc3a,vaporizing.xyz,available,1.79,17.29,high,high,10,namesilo,,
+49193ff4-0aad-4484-8ec0-0a6a8b536392,believed.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",07/11/2026 08:14,07/11/2027 23:59
 c4a6a84b-367b-4827-a588-ffd2cbd8f559,proposal.xyz,resell,,,high,low,8,,,
 efe83e25-3f69-4ca3-abc7-0c83e813c9af,homecare.xyz,resell,,,high,low,9,Dynadot Inc,14/01/2019 03:43,14/01/2027 23:59
 123dea60-fbbd-4b2c-9d96-bc6d68b95414,undisturbing.xyz,available,,,high,high,12,,,
@@ -900,102 +999,3 @@ f5f6cedb-664b-480f-87a9-fe8d649f3801,gdp.xyz,resell,,,high,low,3,"Spaceship, Inc
 4482b17e-ccfb-45e1-9a1a-c16ff1e5532c,indulin.xyz,available,1.79,17.29,high,low,7,namesilo,,
 fe0ace9d-1838-4464-abdd-08bd33eff670,riposts.xyz,available,,,medium,low,7,,,
 e6e2bd71-a498-4fbe-bb7b-71ddfc195bf0,allrighty.xyz,available,2.06,13.97,high,low,9,spaceship,,
-4153f194-b8ca-4808-ad17-e7b8e82ee9d1,outroll.xyz,available,2.06,13.97,high,low,7,spaceship,,
-d46f96b6-1fb7-4bad-8815-6c3b439359bd,focuses.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",28/09/2022 09:19,28/09/2027 23:59
-9dbc755e-5a2e-4b0d-a214-9ad0c99c1576,engrossed.xyz,resell,1.99,20.99,high,low,9,"GMO Internet Group, Inc. d/b/a Onamae.com",16/08/2026 08:55,16/08/2027 23:59
-520fb8b0-67a6-4d59-adf2-7d7446aaef56,holograms.xyz,resell,,,high,low,9,,,
-d51ea874-859b-49e7-a5d0-f832519467df,slice.xyz,resell,,,high,low,5,"GoDaddy.com, LLC",12/06/2014 17:14,12/06/2029 23:59
-97c82a60-2847-48aa-9f1a-5e36c6e896aa,pledgor.xyz,available,1.29,14.21,high,low,7,porkbun,,
-081d2342-e37a-4a71-8dd8-3132b941829d,regal.xyz,resell,,,high,low,5,Dynadot Inc,27/09/2018 05:44,27/09/2030 23:59
-d62dadaf-deb9-4e35-b1f5-3527385ace65,selfactualize.xyz,available,1.79,17.29,high,high,14,namesilo,,
-a261dd93-4708-4de6-808a-d76aaa89fd1f,infj.xyz,resell,,,high,low,4,"GMO Internet Group, Inc. d/b/a Onamae.com",27/01/2026 00:42,27/01/2027 23:59
-869802da-b3fe-4fb9-9843-1932e340c56e,curators.xyz,resell,,,high,low,8,,,
-403a0ded-6eba-4ec4-ba69-da97eb152467,razz.xyz,resell,,,high,low,4,West263 International Limited,20/07/2019 18:49,20/07/2028 23:59
-0f87b340-53a6-48cc-aca7-208c1abdd999,uncommon.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",19/12/2020 20:29,19/12/2030 23:59
-b3645a09-95fa-49c3-9962-0a0cabc0a35b,tawa.xyz,resell,,,high,low,4,,,
-67528ff1-dccf-46d2-8595-8f6b2e58654a,concave.xyz,resell,,,high,low,7,West263 International Limited,01/08/2020 03:52,01/08/2028 23:59
-d3fb2962-a547-4b05-b58d-c0db14668f67,thirties.xyz,available,2.79,17.29,high,low,8,namesilo,,
-2eebc0ec-8384-4c61-b211-ab873d759760,breaker.xyz,resell,,,high,low,7,Dynadot Inc,10/02/2017 01:36,10/02/2028 23:59
-47615517-9873-4ca7-933d-d67e1f0da1bf,saiga.xyz,resell,,,high,low,5,,,
-62a33b1e-1213-4d02-8369-f181605d061c,coupon.xyz,premium,3250,3250,high,low,6,namecheap,,
-669261e7-dc6c-4ea0-a87a-d741d7847f0b,verdancy.xyz,resell,,,high,low,8,,,
-e1e6317b-640c-4095-8b59-bdd5d2ba3b39,mineral.xyz,resell,,,high,low,7,Squarespace Domains II LLC,11/07/2016 22:07,11/07/2027 23:59
-d65d2b52-0991-4543-9b3b-777ecf53bce7,demographical.xyz,available,,,high,high,13,,,
-e10ff326-6875-4f65-ae97-09707db524fb,thorax.xyz,resell,,,high,low,6,,,
-cc800b4e-fbd8-4b15-8927-cc0da1e82ae9,marcher.xyz,available,,,high,medium,7,,,
-ecb2d36a-ff7f-4e29-b380-210e69ef06cb,stockily.xyz,available,2,21.48,high,low,8,namecheap,,
-be65dac6-15ae-4db6-8d53-fce1f9fe2485,interrogatory.xyz,available,5,21.48,high,high,13,unstoppable,,
-c92f8f3e-5728-4e36-acdc-313c0a907036,generalmajor.xyz,available,,,high,high,12,,,
-eb673c8e-f135-407a-93e7-a37158e5201c,missus.xyz,resell,,,high,low,6,,,
-22a2091d-71c8-4768-b3de-8bf4b4ed790b,actuatable.xyz,available,1.5,21.48,high,low,10,namecheap,,
-43c430fe-de32-481f-a7e5-7f4d6f32fedc,xylographist.xyz,available,0.99,16.99,high,low,12,godaddy,,
-9c17be28-755b-4b0b-a581-1c90594b75ae,bobsledders.xyz,available,,,high,low,11,,,
-5008f05b-8a67-47b9-a9a1-57a8b5deeac1,polyglottous.xyz,available,,,high,high,12,,,
-3a53b5c8-4a61-47f1-9f6f-c58303e90de2,tippling.xyz,available,2.79,17.29,high,low,8,namesilo,,
-02d2f324-098a-4c5e-bbb7-8e1e961a379e,cowberry.xyz,available,2,21.48,high,low,8,namecheap,,
-37585e3a-9329-43bd-8420-65de9a274333,seismically.xyz,available,0.99,16.99,high,high,11,godaddy,,
-c8d1345f-b44e-4487-9e0d-cf6486d2d6ea,metaphysics.xyz,resell,,,high,low,11,,,
-8bbf126e-5aae-4a24-9dbd-a8e4a3da97a4,hypnoid.xyz,available,2.06,13.97,high,low,7,spaceship,,
-3273e98d-690f-4a98-89f0-3224999111da,nonroutine.xyz,available,,,high,low,11,,,
-de7d540b-942f-41e2-ae7c-31e6b8db6ef8,jewelled.xyz,available,2.06,13.97,high,low,8,spaceship,,
-30937e82-ffb5-4500-9240-f08d9708cf89,wishbones.xyz,available,,,high,low,9,,,
-f8a6de83-f7df-4155-8e98-2be0c6705306,resultant.xyz,resell,,,high,low,9,Dynadot Inc,12/09/2026 15:05,12/09/2027 23:59
-2ba24ebb-7147-4242-a8e5-6a9cbe119655,pinus.xyz,resell,,,high,low,5,,,
-8535956a-17cb-47bb-b57a-c9e45d87fcd3,doom.xyz,resell,,,high,low,4,Dynadot Inc,09/12/2018 11:49,09/12/2030 23:59
-687ea959-e686-40e9-b206-576e551c9d47,spermatid.xyz,available,0.99,16.99,high,high,9,godaddy,,
-dae8b878-0191-4311-9cd5-6d91694d8551,prosocial.xyz,resell,,,high,low,9,Dynadot Inc,10/08/2026 00:10,10/08/2027 23:59
-b10b3dbc-dafc-45bb-a619-b7073f2815f6,mefloquine.xyz,available,0.99,16.99,high,low,10,godaddy,,
-6862b032-703c-4f4b-8f9b-c1f060be697f,rightfield.xyz,available,5,,high,low,10,unstoppable,,
-83b618d1-ce19-4b37-b7c1-6911e033f873,nanomagnetism.xyz,available,,,high,low,13,,,
-ec21f846-e513-4ee0-825e-a4015b6ec201,nuclear.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",02/06/2014 17:32,02/06/2027 23:59
-e1953f01-b960-40f4-96f4-834e4e200e29,benzene.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",17/04/2025 02:17,17/04/2027 23:59
-047dc1f7-3b15-4ea2-9f76-bada210477bd,plonker.xyz,available,2.06,13.97,high,high,7,spaceship,,
-246a012d-9af6-40bd-95b3-efbc5dd38f2b,asserted.xyz,resell,,,high,low,8,,,
-fab29034-1e1d-45fa-8f1f-7cf2a53c074b,planes.xyz,resell,,,high,low,6,"GoDaddy.com, LLC",03/06/2014 20:41,03/06/2027 23:59
-c29312cc-7146-423e-970e-90eaf8094df7,mantelpiece.xyz,available,2.79,17.29,high,low,11,namesilo,,
-ea3869af-bb50-49a3-b628-7c6bb6351638,algebralike.xyz,available,,,high,high,11,,,
-1c6d09ac-25b6-4b3e-a169-6f01b61419d3,comfyish.xyz,available,1.99,14.45,high,low,8,dynadot,,
-6c182872-647e-4645-97d0-e4409f2a9136,watersides.xyz,available,,,medium,low,10,,,
-86144a97-38d2-43bf-82d2-21158d20aaed,inp.xyz,resell,,,high,low,3,,,
-b68989c7-45d8-45f0-834e-f36f6026c55d,transman.xyz,available,1.29,14.21,high,low,9,porkbun,,
-4117568b-77d0-4cc3-af23-51b653b4a962,heark.xyz,resell,,,high,low,5,,,
-77f25c3a-53d9-4d29-907b-e49bd1e8a009,faa.xyz,resell,,,high,low,3,"GoDaddy.com, LLC",18/08/2025 23:11,18/08/2027 23:59
-dc3ee5cb-cda8-4888-81fd-332f4cf1d1e2,podcasts.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",02/06/2014 17:35,02/06/2027 23:59
-b8a3656e-12a6-450d-a2c0-531544322a69,nattie.xyz,available,1.99,14.45,high,low,6,dynadot,,
-74bd369a-4923-402a-90a0-6d9113fd18b6,ventriloquist.xyz,available,2,21.48,high,low,13,namecheap,,
-30108695-aaa7-4c04-902f-a924ff0e0e9c,aic.xyz,resell,,,high,low,3,,,
-4e522fbe-7f10-4ca5-b06b-8ab7d745abe2,exceptionally.xyz,resell,,,high,low,13,,,
-efd170aa-3933-4730-a0fa-885c5f9fcfe6,priority.xyz,resell,,,high,low,8,Dynadot Inc,21/05/2019 11:13,21/05/2030 23:59
-8ada1cf2-19da-4a5d-8100-2fc5c7a87c39,reestimation.xyz,available,,,high,low,13,,,
-d51d3802-9c61-4462-be67-ec2dbd71d81c,latency.xyz,resell,,,high,low,7,,,
-c3b0223d-ce76-46de-a211-6fae0f8f76ce,kinkajous.xyz,available,,,high,low,9,,,
-6ceb2b95-7d1a-4739-8516-dc49512fb55f,ludicrous.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",04/04/2025 04:02,04/04/2027 23:59
-b048c1ab-f0b1-4e02-9b73-0db408a32443,formulae.xyz,resell,,,high,low,8,,,
-2da7ff30-185a-48a0-9e58-0a5410b397df,pickaxes.xyz,available,,,high,low,8,,,
-b98b451b-981f-4699-a840-4eb9395e70fb,bullplop.xyz,available,5,,high,high,8,unstoppable,,
-813d51fe-870e-47a4-9e2f-0d6e4f3ccacb,sandbar.xyz,resell,,,high,low,7,"GoDaddy.com, LLC",13/05/2015 14:26,13/05/2027 23:59
-5543179e-fb63-4971-87e3-0298cb026919,escorting.xyz,available,,,high,low,9,,,
-254c410b-f761-4875-838a-dc3184d917e0,liberatory.xyz,available,1.29,14.21,high,low,10,porkbun,,
-48868fbb-d9ce-48e6-81d8-8e8921f65fd3,eclipses.xyz,resell,,,high,low,8,,,
-0037119d-d003-4132-a086-b1bfdacd9d6b,copastor.xyz,available,1.79,17.29,high,low,8,namesilo,,
-7cd5e961-0cb3-40dc-9aa6-a4ceec917ca1,pbm.xyz,resell,,,high,low,3,,,
-7258183e-8982-44e4-8fae-a58d2b3b8215,humaniser.xyz,available,,,high,medium,9,,,
-225b30a3-6b88-4189-b97c-77d51ffbbe6b,deodorizers.xyz,available,,,high,low,11,,,
-7c938c2e-1e96-4323-8924-15da941b9e81,weizenbock.xyz,available,2.79,17.29,high,high,10,namesilo,,
-cd56c547-353b-4565-8dca-7bbd91ec3b1e,diagnoses.xyz,resell,,,high,low,9,,,
-e502c049-2c90-4fab-a7c9-d118fecf85e0,holiness.xyz,resell,,,high,low,8,,,
-dedbc7e3-362b-4485-b4c3-0824f97da39a,gating.xyz,resell,,,high,low,6,,,
-fcd4c18f-bf44-468d-bd53-1f2c026281ab,berries.xyz,resell,,,high,low,7,Squarespace Domains II LLC,19/08/2021 03:20,19/08/2030 23:59
-6c5b1ab2-ec01-4f88-a971-a7389a689919,beginnings.xyz,resell,,,high,low,10,,,
-c58fa841-d3c6-462d-8609-45575951110a,formulated.xyz,resell,,,high,low,10,"GoDaddy.com, LLC",27/06/2024 01:10,27/06/2027 23:59
-a5082b23-9640-4b6b-bc00-a6a564531cab,toothcare.xyz,resell,1.99,,high,low,9,Dynadot Inc,05/05/2026 08:04,05/05/2027 23:59
-82aa1815-16b6-408d-ba15-a4dd276b790b,hydrolyze.xyz,resell,,,high,low,9,"GoDaddy.com, LLC",09/02/2024 00:05,09/02/2027 23:59
-4b22a70f-2eb9-4d24-adad-b23d78c89e45,levulose.xyz,available,2.04,14.21,high,high,8,porkbun,,
-15cffead-a223-4421-a91b-159f2e4634a4,oscilloscope.xyz,resell,,,high,low,12,,,
-bc642267-602b-4e54-82d9-3869008fc22f,dawa.xyz,resell,,,high,low,4,,,
-74499b58-a3c7-4a1b-8e16-1ac23351c471,backseat.xyz,resell,,,high,low,8,"GoDaddy.com, LLC",02/06/2014 16:47,02/06/2027 23:59
-5d763a18-a75f-4a67-871d-acd4b21b5f7a,gravedigger.xyz,resell,,,high,low,11,,,
-353bec33-47df-449c-8633-76c31f08d411,artificiall.xyz,available,2.06,13.97,high,high,11,spaceship,,
-3bacb1c0-0a2e-4193-9efc-8dd30c043665,vying.xyz,resell,,,high,low,5,,,
-09e75949-e76a-4f02-b55e-5703e7d6ddbb,maximising.xyz,available,1.99,20.99,high,low,10,name.com,,
-8317f962-72ce-4888-bc36-369c71c3085d,unconvinced.xyz,available,2.79,17.29,high,low,11,namesilo,,
