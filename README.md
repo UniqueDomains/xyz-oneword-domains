@@ -4,9 +4,9 @@
 
 1,000 real .xyz one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [87,651 names on .xyz](https://unique.domains/tld/xyz); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [90,957 names on .xyz](https://unique.domains/tld/xyz); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-31,555 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 243 .xyz sales in the last 12 months, median $999.
+31,871 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 243 .xyz sales in the last 12 months, median $999.
 
 Live page: [unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=top_tld_page)
 
@@ -42,16 +42,16 @@ The first 20 rows of the file, in the file's order.
 | coarse.xyz        | resell    | —              | —             | high           | low    | 6      |
 | ecocar.xyz        | resell    | —              | —             | high           | low    | 6      |
 | moisturise.xyz    | resell    | —              | —             | high           | low    | 10     |
-| westernized.xyz   | available | $12.30         | $11.20        | high           | high   | 11     |
+| westernized.xyz   | available | $1.79          | $17.29        | high           | low    | 11     |
 | composting.xyz    | resell    | —              | —             | high           | low    | 10     |
 | nonspecialist.xyz | available | —              | —             | high           | high   | 13     |
 | wigmaking.xyz     | available | —              | —             | high           | low    | 9      |
 | pseudogene.xyz    | available | $5             | —             | high           | low    | 10     |
 | anecdotist.xyz    | available | $2.79          | $17.29        | high           | low    | 10     |
+| hurrahing.xyz     | available | $5             | —             | high           | low    | 9      |
 | rush.xyz          | resell    | —              | —             | high           | low    | 4      |
 | mimosas.xyz       | resell    | —              | —             | high           | medium | 7      |
 | and.xyz           | resell    | —              | —             | high           | medium | 3      |
-| untethered.xyz    | resell    | —              | —             | high           | low    | 10     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 27,986 names in the live list today.
+- The files hold 1,000 rows of the 30,713 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
