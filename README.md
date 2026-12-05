@@ -1,18 +1,26 @@
-# Available .XYZ One-Word Domains
+# 37,190 Available One-Word .xyz Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=top_home).
+37,190 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 243 .xyz sales in the last 12 months, median $999.
 
-1,000 real .xyz one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [99,660 names on .xyz](https://unique.domains/tld/xyz); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 37,190 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
-36,288 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 243 .xyz sales in the last 12 months, median $999.
+**How many one-word .xyz domains are still available?**
 
-Live page: [unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=top_tld_page)
+37,190 of the 100,910 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .xyz domain cost?**
+
+GoDaddy is the cheapest first year today at $0.99, and renews at $16.99.
+
+**What do .xyz domains sell for?**
+
+243 .xyz sales in the last 12 months, median $999.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [xyz.csv](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv), 1,000 rows
 - [xyz.json](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/xyz-oneword-do
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| tilly.xyz         | resell    | —              | —             | high           | low    | 5      |
-| alto.xyz          | resell    | —              | —             | high           | medium | 4      |
-| gmg.xyz           | resell    | —              | —             | high           | medium | 3      |
-| ve.xyz            | premium   | $1,035.20      | $1,035.20     | high           | low    | 3      |
-| napa.xyz          | premium   | —              | —             | high           | medium | 4      |
-| deskfast.xyz      | resell    | —              | —             | high           | low    | 8      |
-| sparkie.xyz       | resell    | —              | —             | high           | low    | 7      |
-| upgradable.xyz    | resell    | —              | —             | high           | low    | 10     |
-| hibernise.xyz     | available | $1.79          | $17.29        | high           | low    | 9      |
-| coarse.xyz        | resell    | —              | —             | high           | low    | 6      |
-| ecocar.xyz        | resell    | —              | —             | high           | low    | 6      |
-| moisturise.xyz    | resell    | —              | —             | high           | low    | 10     |
-| westernized.xyz   | available | $1.79          | $17.29        | high           | low    | 11     |
-| composting.xyz    | resell    | —              | —             | high           | low    | 10     |
-| nonspecialist.xyz | available | —              | —             | high           | high   | 13     |
-| wigmaking.xyz     | available | $2.06          | $13.97        | high           | low    | 9      |
-| pseudogene.xyz    | available | $5             | —             | high           | low    | 10     |
-| anecdotist.xyz    | available | $2.79          | $17.29        | high           | low    | 10     |
-| hurrahing.xyz     | available | $5             | —             | high           | low    | 9      |
-| rush.xyz          | resell    | —              | —             | high           | low    | 4      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abirritates.xyz   | available | —              | —             | low    | 11     |
+| absorptance.xyz   | available | $5             | —             | low    | 11     |
+| abune.xyz         | available | $5             | —             | low    | 5      |
+| accentuated.xyz   | available | —              | —             | high   | 11     |
+| accoutering.xyz   | available | —              | —             | high   | 11     |
+| accrescing.xyz    | available | —              | —             | low    | 10     |
+| acetylase.xyz     | available | $5             | —             | low    | 9      |
+| acidotoxicity.xyz | available | —              | —             | high   | 13     |
+| actable.xyz       | available | $2.79          | $17.29        | low    | 7      |
+| adaptogen.xyz     | resell    | —              | —             | low    | 9      |
+| adhibit.xyz       | available | $5             | —             | low    | 7      |
+| admired.xyz       | resell    | —              | —             | low    | 7      |
+| aerate.xyz        | resell    | —              | —             | low    | 6      |
+| aggrotech.xyz     | available | $1.79          | $17.29        | low    | 9      |
+| agitate.xyz       | resell    | —              | —             | low    | 7      |
+| ajitsuke.xyz      | available | $2.79          | $17.29        | low    | 8      |
+| alate.xyz         | available | —              | —             | low    | 5      |
+| alfresco.xyz      | resell    | —              | —             | low    | 8      |
+| all.xyz           | premium   | —              | —             | medium | 3      |
+| allelic.xyz       | available | $1.79          | $17.29        | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 37,483 names in the live list today.
+- The files hold 1,000 rows of the 40,286 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
