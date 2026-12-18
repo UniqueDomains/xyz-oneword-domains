@@ -1,14 +1,14 @@
-# 63,774 Available One-Word .xyz Domains
+# 65,711 Available One-Word .xyz Domains
 
-63,774 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 238 .xyz sales in the last 12 months, median $999.
+65,711 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 238 .xyz sales in the last 12 months, median $999.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 63,774 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (13,045 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (72,907 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,210)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
+**[See all 65,711 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (13,530 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (75,162 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,666)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
 **How many one-word .xyz domains are still available?**
 
-63,774 of the 136,784 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+65,711 of the 139,124 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .xyz domain cost?**
 
@@ -43,7 +43,6 @@ The first 20 names of the file in alphabetical order.
 | abecedary.xyz   | resell    | —              | —             | low    | 9      |
 | abirritates.xyz | available | —              | —             | low    | 11     |
 | abode.xyz       | resell    | —              | —             | medium | 5      |
-| absorptance.xyz | available | $5             | —             | low    | 11     |
 | abune.xyz       | available | $5             | —             | low    | 5      |
 | accoutering.xyz | available | —              | —             | high   | 11     |
 | accrescing.xyz  | available | —              | —             | low    | 10     |
@@ -51,6 +50,7 @@ The first 20 names of the file in alphabetical order.
 | acmd.xyz        | resell    | —              | —             | low    | 4      |
 | acrophile.xyz   | available | $2.79          | $17.29        | low    | 9      |
 | actinolite.xyz  | available | $2             | $21.48        | low    | 10     |
+| adaptably.xyz   | available | $13.50         | $13.50        | low    | 9      |
 | adaptogen.xyz   | resell    | —              | —             | low    | 9      |
 | adhibit.xyz     | available | $5             | —             | low    | 7      |
 | advantages.xyz  | resell    | —              | —             | low    | 10     |
