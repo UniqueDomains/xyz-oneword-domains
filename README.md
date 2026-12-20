@@ -1,14 +1,14 @@
-# 68,096 Available One-Word .xyz Domains
+# 70,846 Available One-Word .xyz Domains
 
-68,096 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 238 .xyz sales in the last 12 months, median $999.
+70,846 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 240 .xyz sales in the last 12 months, median $999.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 68,096 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (14,190 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (77,832 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
+**[See all 70,846 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
 **How many one-word .xyz domains are still available?**
 
-68,096 of the 142,015 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+70,846 of the 145,094 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .xyz domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $0.99, and renews at $16.99.
 
 **What do .xyz domains sell for?**
 
-238 .xyz sales in the last 12 months, median $999.
+240 .xyz sales in the last 12 months, median $999.
 
 ## Download
 
@@ -41,7 +41,6 @@ The first 20 names of the file in alphabetical order.
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abecedary.xyz   | resell    | —              | —             | low    | 9      |
-| abirritates.xyz | available | —              | —             | low    | 11     |
 | abode.xyz       | resell    | —              | —             | medium | 5      |
 | abune.xyz       | available | $5             | —             | low    | 5      |
 | accoutering.xyz | available | —              | —             | high   | 11     |
@@ -59,6 +58,7 @@ The first 20 names of the file in alphabetical order.
 | agateware.xyz   | available | $2.06          | $13.97        | low    | 9      |
 | aggrotech.xyz   | available | $1.79          | $17.29        | low    | 9      |
 | agitate.xyz     | resell    | —              | —             | low    | 7      |
+| agripower.xyz   | resell    | —              | —             | low    | 9      |
 | aiguilette.xyz  | available | $5             | —             | low    | 10     |
 
 ## What is in the data
