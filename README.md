@@ -1,14 +1,14 @@
-# 81,703 Available One-Word .xyz Domains
+# 84,558 Available One-Word .xyz Domains
 
-81,703 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 235 .xyz sales in the last 12 months, median $999.
+84,558 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 233 .xyz sales in the last 12 months, median $999.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 81,703 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
+**[See all 84,558 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
 **How many one-word .xyz domains are still available?**
 
-81,703 of the 157,709 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+84,558 of the 161,695 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .xyz domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $0.99, and renews at $16.99.
 
 **What do .xyz domains sell for?**
 
-235 .xyz sales in the last 12 months, median $999.
+233 .xyz sales in the last 12 months, median $999.
 
 ## Download
 
@@ -47,7 +47,6 @@ The first 20 names of the file in alphabetical order.
 | acesulfame.xyz  | available | $5             | —             | low    | 10     |
 | acrocyst.xyz    | available | $2.04          | $14.45        | low    | 8      |
 | acrophile.xyz   | available | $2.79          | $17.29        | low    | 9      |
-| actinolite.xyz  | available | $2             | $21.48        | low    | 10     |
 | adaptogen.xyz   | resell    | —              | —             | low    | 9      |
 | adhibit.xyz     | available | $5             | —             | low    | 7      |
 | admynistre.xyz  | available | $13.50         | $13.50        | low    | 10     |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | agionym.xyz     | available | $2             | $21.48        | low    | 7      |
 | agitate.xyz     | resell    | —              | —             | low    | 7      |
 | agripower.xyz   | resell    | —              | —             | low    | 9      |
+| aiguilette.xyz  | available | $5             | —             | low    | 10     |
 
 ## What is in the data
 
