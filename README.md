@@ -1,14 +1,14 @@
-# 90,664 Available One-Word .xyz Domains
+# 93,801 Available One-Word .xyz Domains
 
-90,664 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 233 .xyz sales in the last 12 months, median $1,000.
+93,801 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 233 .xyz sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 90,664 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
+**[See all 93,801 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (24,638 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
 **How many one-word .xyz domains are still available?**
 
-90,664 of the 169,933 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+93,801 of the 174,208 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .xyz domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | demand | length |
-| --------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abecedary.xyz   | resell    | —              | —             | low    | 9      |
-| abode.xyz       | resell    | —              | —             | medium | 5      |
-| accoutering.xyz | available | —              | —             | high   | 11     |
-| accrescing.xyz  | available | —              | —             | low    | 10     |
-| acesulfame.xyz  | available | $5             | —             | low    | 10     |
-| acrocyst.xyz    | available | $2.04          | $14.45        | low    | 8      |
-| acrophile.xyz   | available | $2.79          | $17.29        | low    | 9      |
-| adaptogen.xyz   | resell    | —              | —             | low    | 9      |
-| admynistre.xyz  | available | $13.50         | $13.50        | low    | 10     |
-| advantages.xyz  | resell    | —              | —             | low    | 10     |
-| advaunce.xyz    | available | $2.06          | $13.97        | low    | 8      |
-| aegypiidae.xyz  | available | $2.79          | $17.29        | low    | 10     |
-| agateware.xyz   | available | $2.06          | $13.97        | low    | 9      |
-| aggrotech.xyz   | available | $1.79          | $17.29        | low    | 9      |
-| agitate.xyz     | resell    | —              | —             | low    | 7      |
-| agripower.xyz   | resell    | —              | —             | low    | 9      |
-| aiguilette.xyz  | available | $5             | —             | low    | 10     |
-| ajitsuke.xyz    | available | $2.79          | $17.29        | low    | 8      |
-| alkalosis.xyz   | available | $2             | $21.48        | low    | 9      |
-| all.xyz         | premium   | —              | —             | medium | 3      |
+| domain           | status    | purchase_price | renewal_price | demand | length |
+| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abecedary.xyz    | resell    | —              | —             | low    | 9      |
+| abode.xyz        | resell    | —              | —             | medium | 5      |
+| accoutering.xyz  | available | —              | —             | high   | 11     |
+| accrescing.xyz   | available | —              | —             | low    | 10     |
+| acesulfame.xyz   | available | $5             | —             | low    | 10     |
+| acrocyst.xyz     | available | $2.04          | $14.45        | low    | 8      |
+| acrophile.xyz    | available | $2.79          | $17.29        | low    | 9      |
+| adaptogen.xyz    | resell    | —              | —             | low    | 9      |
+| admynistre.xyz   | available | $13.50         | $13.50        | low    | 10     |
+| advantages.xyz   | resell    | —              | —             | low    | 10     |
+| advaunce.xyz     | available | $2.06          | $13.97        | low    | 8      |
+| aegypiidae.xyz   | available | $2.79          | $17.29        | low    | 10     |
+| aeropolitics.xyz | available | $5             | —             | low    | 12     |
+| agateware.xyz    | available | $2.06          | $13.97        | low    | 9      |
+| aggrotech.xyz    | available | $1.79          | $17.29        | low    | 9      |
+| agitate.xyz      | resell    | —              | —             | low    | 7      |
+| agripower.xyz    | resell    | —              | —             | low    | 9      |
+| aiguilette.xyz   | available | $5             | —             | low    | 10     |
+| ajitsuke.xyz     | available | $2.79          | $17.29        | low    | 8      |
+| alkalosis.xyz    | available | $2             | $21.48        | low    | 9      |
 
 ## What is in the data
 
