@@ -1,14 +1,14 @@
-# 96,706 Available One-Word .xyz Domains
+# 101,237 Available One-Word .xyz Domains
 
-96,706 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 232 .xyz sales in the last 12 months, median $1,020.
+101,237 one-word .xyz names are free to register today, from $0.99 the first year at GoDaddy. Renewal there $16.99, 17 times the first year. 231 .xyz sales in the last 12 months, median $1,041.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 96,706 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (25,489 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,414 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
+**[See all 101,237 names at unique.domains/tld/xyz](https://unique.domains/tld/xyz?utm_source=github&utm_medium=referral&utm_campaign=repo_xyz_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/xyz-oneword-domains/raw/main/xyz.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/xyz-oneword-domains/stargazers)
 
 **How many one-word .xyz domains are still available?**
 
-96,706 of the 178,354 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+101,237 of the 183,989 .xyz names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .xyz domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $0.99, and renews at $16.99.
 
 **What do .xyz domains sell for?**
 
-232 .xyz sales in the last 12 months, median $1,020.
+231 .xyz sales in the last 12 months, median $1,041.
 
 ## Download
 
@@ -41,7 +41,6 @@ The first 20 names of the file in alphabetical order.
 | domain           | status    | purchase_price | renewal_price | demand | length |
 | ---------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abode.xyz        | resell    | —              | —             | medium | 5      |
-| accoutering.xyz  | available | —              | —             | high   | 11     |
 | accrescing.xyz   | available | —              | —             | low    | 10     |
 | acesulfame.xyz   | available | $5             | —             | low    | 10     |
 | acrocyst.xyz     | available | $2.04          | $14.45        | low    | 8      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | all.xyz          | premium   | —              | —             | medium | 3      |
 | allegement.xyz   | available | $2.79          | $17.29        | low    | 10     |
 | allision.xyz     | available | $2.06          | $13.97        | low    | 8      |
+| alloenzyme.xyz   | available | $13.50         | $13.50        | low    | 10     |
 
 ## What is in the data
 
